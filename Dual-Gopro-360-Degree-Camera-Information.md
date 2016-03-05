@@ -9,7 +9,7 @@
 | USB Mini Cables                                                  | 2        |
 | 64GB microSD Cards (One per camera)                              | 2        |
 | 16GB SD Card (For Zoom H2n audio recorder)                       | 1        |
-| 2GB SD Card (Came packaged with Zoom H2n)                        | 1        |
+| 2GB SD Card (Came with Zoom H2n)                                 | 1        |
 | USB microSD Card Readers                                         | 2        |
 | microSD Adaptors                                                 | 2        |
 | Extra 3.5mm (1/8") to 3.5mm (1/8") headphone right angle adaptor | 1        |
