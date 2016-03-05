@@ -26,7 +26,6 @@
 | One Page of Operating Instructions                          |
 
 	
-
 # 360 Dual GoPro Rig Operation and Care Information
 
 **Camera Operation**
