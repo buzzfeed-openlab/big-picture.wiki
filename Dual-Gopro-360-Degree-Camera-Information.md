@@ -19,7 +19,7 @@
 
 | Etc.                                                        |
 |-------------------------------------------------------------|
-| Zipties                                                     |
+| Cable Ties                                                  |
 | Lens Wipes                                                  |
 | Pens (for releasing GoPro cover plates to change batteries) |
 | Extra AA Batteries                                          |
