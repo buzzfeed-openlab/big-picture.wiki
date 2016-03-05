@@ -1,3 +1,16 @@
+# Camera Rig Parts (Prices as of February, 2016)
+
+| Item                                              | Quantity | Price    |
+|---------------------------------------------------|----------|---------:|
+| 220 Degree Lenses (M12 Thread)                    | 2        |   $95.40 |
+| GoPro 3+ Black Cameras (Refurbished)              | 2        |  $560.00 |
+| GoPro Dual Sync Cable                             | 1        |  $199.99 |
+| 3.5mm (1/8") to USB Mic adaptor for GoPro Cameras | 1        |   $19.99 |
+| Zoom H2n Audio Recorder                           | 1        |  $160.00 |
+| 3.5mm (1/8") Headphones Splitter                  | 1        |    $3.18 |
+|                                                   |          |          |
+|                                                   | Total    | $1049.56 |
+
 # Camera Bag Accessories
 
 | Accessory                                                        | Quantity |
