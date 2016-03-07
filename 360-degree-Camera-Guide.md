@@ -1,4 +1,6 @@
-# Camera Rig Parts (Prices as of February, 2016)
+# Camera Rig Parts
+
+## Price List (As of Feb 2016)
 
 | Item                                              | Quantity | Price    |
 |---------------------------------------------------|----------|---------:|
@@ -12,7 +14,7 @@
 |                                                   |          |          |
 |                                                   | Total    | $1049.56 |
 
-# Camera Bag Accessories
+## Camera Bag Accessories
 
 | Accessory                                                        | Quantity |
 |------------------------------------------------------------------|----------|
