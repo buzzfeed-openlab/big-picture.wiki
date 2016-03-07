@@ -1,5 +1,7 @@
 # Camera Rig Parts
 
+See also: [Ben's post on the 360 camera's first field test](http://www.buzzfeed.com/tag/gopro_rig) and our [instructions for 3D printing necessary parts](http://www.thingiverse.com/thing:1392134).
+
 ## Price List (As of Feb 2016)
 
 | Item                                              | Quantity | Price    |
