@@ -15,3 +15,7 @@ Last year at least two successful applications included two or three very differ
 > Can I just email you my proposal?
 
 No. We actually need you to [submit an application](http://www.buzzfeed.com/about/jobs?gh_jid=165521). If you really can't do that, let me know what is going on and I'll try to help.
+
+> How do I ask a question?
+
+You can email <openlab@buzzfeed.com> or poke us on Twitter [@openlab](https://twitter.com/openlab) or leave a comment here. Open to any new and different ways you'd like to ask questions. 
