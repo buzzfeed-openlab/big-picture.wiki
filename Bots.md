@@ -1,3 +1,5 @@
+Research for the bot canon
+
 # On Twitter 
 
 [every time fuckers in congress fuck with wikipedia](https://twitter.com/congressedits)   
