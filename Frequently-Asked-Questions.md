@@ -12,10 +12,18 @@ Our expectation is that you'll be "in residence" in the lab in San Francisco. We
 
 Last year at least two successful applications included two or three very different proposals. So feel free to spin out a couple of different possible projects that you'd be excited to work on. But not more than three. If you give us more than three our eyes are going to glaze over. And if you have exactly one thing you're excited to spend a year working on, don't feel like you have to bulk your proposal out with competing ideas. But if you are vacillating between two endeavors that you're really excited about working on and you can't quite decide which is the right fit.
 
+> I don't suppose you have any need of a cell biologist at the lab?
+
+We don't have any cell biologists now, and the lab is definitely more "maker space" than "petri dishes." I'm personally a huge fan of [Critical Art Ensemble](http://www.critical-art.net/) and their [biotech work](http://www.critical-art.net/). There's some fantastic biology-driven work happening at [Eyebeam](https://eyebeam.org/people/current-residents) right now, too. And [HabitatMap](http://www.habitatmap.org/) in NYC is doing some really interesting work around water testing and pollution. Those are just things I'm excited about, and none of them are really cell biology, but I'd love to hear what you're thinking.
+
+The catch -- and this is true for a few other questions I've gotten lately -- is that we don't have any senior biologists on site. We're good about finding the advisors you need if they aren't already on our advisory group, but that is really not the same as being in a lab or an academic environment. 
+
+The other catch is that you need to spell out for us what all you'd need to complete your project. We have [3d printers](http://www.buzzfeed.com/benkreimer/3d-printer-review) and some power tools for building and refining prototypes, but we have 0 microscopes, 0 petridishes. We have no way to sterilize things and we don't have a fridge right now. So if your project requires a complete micro-biology lab, we might have a hard time making it work. 
+
 > Can I just email you my proposal?
 
 No. We actually need you to [submit an application](http://www.buzzfeed.com/about/jobs?gh_jid=165521). If you really can't do that, let me know what is going on and I'll try to help.
 
 > How do I ask a question?
 
-You can email <openlab@buzzfeed.com> or poke us on Twitter [@openlab](https://twitter.com/openlab) or leave a comment here. Open to any new and different ways you'd like to ask questions. 
+You can email <openlab@buzzfeed.com> or poke us on Twitter [@openlab](https://twitter.com/openlab) or leave a comment here. Open to any new and different ways you'd like to ask questions. You can always reach out to Amanda directly too. 
