@@ -1,3 +1,5 @@
+(about [applying](http://www.buzzfeed.com/amandahickman/join-buzzfeed-open-lab) for an Open Lab fellowship)
+
 Where by "frequent" I mean "once". So these are really just questions I've answered this week that more than one person might want to know the answer to. If you have a question, I'm <mailto:amanda.hickman@buzzfeed.com>
 
 > Could you clarify if the fellowship assumes full-time (40+ hours per week) participation in the lab, or if that is a more flexible program in which you would essentially be using the $100k salary to travel in and out of the area several times a month to be plugged in and actively engaged on a more ad hoc basis.
