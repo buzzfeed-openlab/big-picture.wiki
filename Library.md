@@ -1,6 +1,7 @@
 # Books We Have
 + [Beautiful Trouble](http://beautifultrouble.org/)
 + [The Art of Electronics](http://www.artofelectronics.com/)
++ [Natural Language Processing with Python](http://www.greenapplebooks.com/book/9780596516499)
 
 # Recommended Reading
 
