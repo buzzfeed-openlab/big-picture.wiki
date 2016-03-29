@@ -20,6 +20,10 @@ The catch -- and this is true for a few other questions I've gotten lately -- is
 
 The other catch is that you need to spell out for us what all you'd need to complete your project. We have [3d printers](http://www.buzzfeed.com/benkreimer/3d-printer-review) and some power tools for building and refining prototypes, but we have 0 microscopes, 0 petridishes. We have no way to sterilize things and we don't have a fridge right now. So if your project requires a complete micro-biology lab, we might have a hard time making it work. 
 
+>  I am wondering if folks with no hardware or software initiative could still apply with a project centered around user research themes?
+
+We're definitely looking for proposals for things that you're going to ~make~ so there should be some kind of hardware or software component that you will be building out. Which is to say ... no. Sorry. 
+
 > Can I just email you my proposal?
 
 No. We actually need you to [submit an application](http://www.buzzfeed.com/about/jobs?gh_jid=165521). If you really can't do that, let me know what is going on and I'll try to help.
