@@ -19,5 +19,14 @@ http://www.zachpoff.com/projects/pondstation/
 
 [GQRX](http://gqrx.dk/) -- radio receiver
 
+Laura Poitras has a piece in the current "Astro Noise" show that includes data leaked from local wifi devices.  however, looking at it, i couldn't get it to register any of my own devices.  it's possible that it was displaying info from devices that weren't physically present.
+
+<http://www.nytimes.com/2016/02/05/arts/design/laura-poitras-astro-noise-examines-surveillance-and-the-new-normal.html>
+
+>> We also discover that whatever electronic devices we’re carrying have
+>> been detected and recorded: We see coded references to them scrolling
+>> down a video screen.
+
+
 ## Context
 + [This Bin is Following You (QZ)](http://qz.com/112873/this-recycling-bin-is-following-you/)
