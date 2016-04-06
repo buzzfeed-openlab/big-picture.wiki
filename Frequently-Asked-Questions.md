@@ -24,6 +24,10 @@ The other catch is that you need to spell out for us what all you'd need to comp
 
 We're definitely looking for proposals for things that you're going to ~make~ so there should be some kind of hardware or software component that you will be building out. Which is to say ... no. Sorry. 
 
+> In the job description I see that you would like to see projects that relate to augmented reality, virtual reality, machine learning or artificial intelligence. My project would only lightly incorporate machine learning. Should I still apply?
+
+Yes!  Those are just ideas to prime the pump. I'm 100% sure that there are great projects our there that don't incorporate any of those tools. That is definitely not the whole, complete list of tools and projects we're interested in. 
+
 > Can I just email you my proposal?
 
 No. We actually need you to [submit an application](http://www.buzzfeed.com/about/jobs?gh_jid=165521). If you really can't do that, let me know what is going on and I'll try to help.
