@@ -7,6 +7,9 @@ Where by "frequent" I mean "once". So these are really just questions I've answe
 
 Our expectation is that you'll be "in residence" in the lab in San Francisco. We're looking for folks who want to be part of our Open Lab. So yes, we expect you to be based in our San Francisco office day to day.
 
+> My proposal isn't really about "journalism" ... should I still apply?
+
+Take a look at the current projects -- especially Saito and Christine Sunu! We're interested in projects that change the way we think about gathering knowledge and telling stories. They don't have to be journalism driven. 
 
 > I'm working on my BuzzFeed Open Lab fellowship proposal, but I'm slightly concerned that I am trying to smoosh together two different proposals. Which one is a better fit?
 
