@@ -1,7 +1,5 @@
 (about [applying](http://www.buzzfeed.com/amandahickman/join-buzzfeed-open-lab) for an Open Lab fellowship)
 
-Where by "frequent" I mean "once". So these are really just questions I've answered this week that more than one person might want to know the answer to. If you have a question, I'm <mailto:amanda.hickman@buzzfeed.com>
-
 > Is it too late to apply?
 
 It is. Sorry! In 2016 we released our call for fellows in early March and the application deadline for Fall 2016 Fellows was May 1, 2016. [Subscribe to our newsletter](http://tinyletter.com/openlab) if you don't want to miss our next call. 
