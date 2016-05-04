@@ -2,6 +2,10 @@
 
 Where by "frequent" I mean "once". So these are really just questions I've answered this week that more than one person might want to know the answer to. If you have a question, I'm <mailto:amanda.hickman@buzzfeed.com>
 
+> Is it too late to apply?
+
+It is. Sorry! In 2016 we released our call for fellows in early March and the application deadline for Fall 2016 Fellows was May 1, 2016. [Subscribe to our newsletter](http://tinyletter.com/openlab) if you don't want to miss our next call. 
+
 > Could you clarify if the fellowship assumes full-time (40+ hours per week) participation in the lab, or if that is a more flexible program in which you would essentially be using the $100k salary to travel in and out of the area several times a month to be plugged in and actively engaged on a more ad hoc basis.
 
 
@@ -33,7 +37,7 @@ Yes!  Those are just ideas to prime the pump. I'm 100% sure that there are great
 
 > Can I just email you my proposal?
 
-No. We actually need you to [submit an application](http://www.buzzfeed.com/about/jobs?gh_jid=165521). If you really can't do that, let me know what is going on and I'll try to help.
+No. We actually need you to submit an application. If you really can't do that, let me know what is going on and I'll try to help.
 
 > How do I ask a question?
 
