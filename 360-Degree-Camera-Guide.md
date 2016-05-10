@@ -7,26 +7,24 @@ See also: [Ben's post on the 360 camera's first field test](http://www.buzzfeed.
 | Item                                              | Quantity | Price    |
 |---------------------------------------------------|----------|---------:|
 | 220 Degree Lenses (M12 Thread)                    | 2        |   $95.40 |
-| GoPro 3+ Black Cameras (Refurbished)              | 2        |  $560.00 |
-| GoPro Dual Sync Cable                             | 1        |  $199.99 |
+| GoPro 3+ Black Cameras (Refurbished)              | 2        |  $700.00 |
+| GoPro Dual Sync Cable (Amazon.com)                | 1        |  $179.00 |
 | 3.5mm (1/8") to USB Mic adaptor for GoPro Cameras | 1        |   $19.99 |
 | Zoom H2n Audio Recorder                           | 1        |  $160.00 |
 | 3.5mm (1/8") Adaptor Cable (About 2" long)        | 1        |   $10.99 |
 | 3.5mm (1/8") Headphones Splitter                  | 1        |    $3.18 |
+| Lexar 64GB microSDXC UHS-I 633X SD Cards          | 2        |   $34.95 |
+| Slik Sprint Pro II Tripod                         | 1        |   $90.00 |
 |                                                   |          |          |
-|                                                   | Total    | $1049.56 |
+|                                                   | Total    | $1292.53 |
 
 ## Camera Bag Accessories
 
 | Accessory                                                        | Quantity |
 |------------------------------------------------------------------|----------|
-| Slik Sprint Pro II Tripod                                        | 1        |
-| 64GB microSD Cards (One per camera)                              | 2        |
-| 16GB SD Card (For Audio Recorder)                                | 1        |
-| Extra GoPro 3+ Batteries                                         | 4        |
-| USB Mini Cables                                                  | 2        |
-| 64GB microSD Cards (One per camera)                              | 2        |
 | 16GB SD Card (For Zoom H2n audio recorder)                       | 1        |
+| Extra GoPro 3+ Batteries                                         | 4        |
+| USB Mini Cables (For Charging GoPros)                            | 2        |
 | 2GB SD Card (Came with Zoom H2n)                                 | 1        |
 | USB microSD Card Readers                                         | 2        |
 | microSD Adaptors                                                 | 2        |
