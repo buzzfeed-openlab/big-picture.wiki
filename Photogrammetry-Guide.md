@@ -10,11 +10,11 @@ Examples:
 
 <table><tr><td>
 Rendering of an object:
-https://skfb.ly/GNrr 
+<https://skfb.ly/GNrr>
 
 </td><td>
 Rendering of a room:
-https://skfb.ly/NvMU 
+<https://skfb.ly/NvMU>
 
 </td></tr></table>
 
