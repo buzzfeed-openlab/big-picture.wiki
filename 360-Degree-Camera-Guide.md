@@ -20,17 +20,15 @@ See also: [Ben's post on the 360 camera's first field test](http://www.buzzfeed.
 
 ## Camera Bag Accessories
 
-| Accessory                                                        | Quantity |
-|------------------------------------------------------------------|----------|
-| 16GB SD Card (For Zoom H2n audio recorder)                       | 1        |
-| Extra GoPro 3+ Batteries                                         | 4        |
-| USB Mini Cables (For Charging GoPros)                            | 2        |
-| 2GB SD Card (Came with Zoom H2n)                                 | 1        |
-| USB microSD Card Readers                                         | 2        |
-| microSD Adaptors                                                 | 2        |
-| Extra 3.5mm (1/8") to 3.5mm (1/8") headphone right angle adaptor | 1        |
-| Extra 3.5mm (1/8") Headphones Splitter                           | 1        |
-| GoPro 3+ Battery Charger                                         | 2        |
+| Accessory                                                        | Quantity | Price   |
+|------------------------------------------------------------------|----------|--------:|
+| 16GB SD Card (For Zoom H2n audio recorder)                       | 1        |   $6.00 |
+| Extra GoPro 3+ Batteries                                         | 4        |  $68.00 |
+| USB Mini Cables (Came with GoPros)                               | 2        |   $0.00 |
+| 2GB SD Card (Came with Zoom H2n)                                 | 1        |   $0.00 |
+| USB microSD Card Readers (Came with SD Cards)                    | 2        |   $0.00 |
+| microSD Adaptors (Came with SD Cards)                            | 2        |   $0.00 |
+| GoPro 3+ Dual Battery Charger                                    | 1        |  $23.00 |
                                                                             
 
 | Etc.                                                        |
@@ -61,7 +59,7 @@ See also: [Ben's post on the 360 camera's first field test](http://www.buzzfeed.
 
 **Charging the Cameras** 
 
-* Use the included GoPro USB cables and plug in the cameras.
+* Use the two GoPro USB mini cables and plug in the cameras.
 
 **Changing Batteries** 
 
