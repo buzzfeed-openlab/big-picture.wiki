@@ -20,7 +20,7 @@ See also: [Ben's post on the 360 camera's first field test](http://www.buzzfeed.
 
 ## Camera Bag Accessories
 
-| Accessory                                                        | Quantity | Price   |
+| Accessory                                                        | Quantity | Est. Price   |
 |------------------------------------------------------------------|----------|--------:|
 | 16GB SD Card (For Zoom H2n audio recorder)                       | 1        |   $6.00 |
 | Extra GoPro 3+ Batteries                                         | 4        |  $68.00 |
