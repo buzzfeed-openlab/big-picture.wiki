@@ -6,8 +6,17 @@ It is. Sorry! In 2016 we released our call for fellows in early March and the ap
 
 > Could you clarify if the fellowship assumes full-time (40+ hours per week) participation in the lab, or if that is a more flexible program in which you would essentially be using the $100k salary to travel in and out of the area several times a month to be plugged in and actively engaged on a more ad hoc basis.
 
-
 Our expectation is that you'll be "in residence" in the lab in San Francisco. We're looking for folks who want to be part of our Open Lab. So yes, we expect you to be based in our San Francisco office day to day.
+
+> How much context does my proposal need?
+
+That is obviously super relative, but here are some tips: on our first pass, we really just want to get a sense of what you are proposing to do. Somewhere right at the top of your cover letter, tell us what you want to do. You can restate that, and expand on it, in your project proposal. 
+
+> What are you looking for in the proposals?
+
+We want to see that you can articulate what you plan to do, that you have a clear sense of what it will take to do it, and that you have the capacity to do it. 
+
+And then we're looking for projects that we think are interesting, or that we think will move the needle forward in the area you're working in. 
 
 > My proposal isn't really about "journalism" ... should I still apply?
 
