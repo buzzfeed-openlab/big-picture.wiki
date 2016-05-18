@@ -6,14 +6,14 @@ See also: [Ben's post on the 360 camera's first field test](http://www.buzzfeed.
 
 | Item                                              | Quantity | Price    |
 |---------------------------------------------------|----------|---------:|
-| 220 Degree Lenses (M12 Thread)                    | 2        |   $95.40 |
 | GoPro 3+ Black Cameras (Refurbished)              | 2        |  $700.00 |
+| Lexar 64GB microSDXC UHS-I 633X SD Cards          | 2        |   $34.95 |
 | GoPro Dual Sync Cable (Amazon.com)                | 1        |  $179.00 |
-| 3.5mm (1/8") to USB Mic adaptor for GoPro Cameras | 1        |   $19.99 |
+| 220 Degree Lenses (M12 Thread)                    | 2        |   $95.40 |
 | Zoom H2n Audio Recorder                           | 1        |  $160.00 |
 | 3.5mm (1/8") Adaptor Cable (About 2" long)        | 1        |   $10.99 |
 | 3.5mm (1/8") Headphones Splitter                  | 1        |    $3.18 |
-| Lexar 64GB microSDXC UHS-I 633X SD Cards          | 2        |   $34.95 |
+| 3.5mm (1/8") to USB Mic adaptor for GoPro Cameras | 1        |   $19.99 |
 | Slik Sprint Pro II Tripod                         | 1        |   $90.00 |
 |                                                   |          |          |
 |                                                   | Total    | $1292.53 |
@@ -22,12 +22,12 @@ See also: [Ben's post on the 360 camera's first field test](http://www.buzzfeed.
 
 | Accessory                                                        | Quantity | Est. Price   |
 |------------------------------------------------------------------|----------|--------:|
-| 16GB SD Card (For Zoom H2n audio recorder)                       | 1        |   $6.00 |
 | Extra GoPro 3+ Batteries                                         | 4        |  $68.00 |
-| USB Mini Cables (Came with GoPros)                               | 2        |   $0.00 |
-| 2GB SD Card (Came with Zoom H2n)                                 | 1        |   $0.00 |
-| USB microSD Card Readers (Came with SD Cards)                    | 2        |   $0.00 |
-| microSD Adaptors (Came with SD Cards)                            | 2        |   $0.00 |
+| USB Mini Cables (Came with GoPros)                               | 2        |  -      |
+| USB microSD Card Readers (Came with SD Cards)                    | 2        |  -      |
+| microSD Adaptors (Came with SD Cards)                            | 2        |  -      |
+| 16GB SD Card (For Zoom H2n audio recorder)                       | 1        |   $6.00 |
+| 2GB SD Card (Came with Zoom H2n)                                 | 1        |  -      |
 | GoPro 3+ Dual Battery Charger                                    | 1        |  $23.00 |
                                                                             
 
