@@ -4,19 +4,20 @@ See also: [Ben's post on the 360 camera's first field test](http://www.buzzfeed.
 
 ## Price List (As of Feb 2016)
 
-| Item                                              | Quantity | Price    |
-|---------------------------------------------------|----------|---------:|
-| GoPro 3+ Black Cameras (Refurbished)              | 2        |  $700.00 |
-| Lexar 64GB microSDXC UHS-I 633X SD Cards          | 2        |   $34.95 |
-| GoPro Dual Sync Cable (Amazon.com)                | 1        |  $179.00 |
-| 220 Degree Lenses (M12 Thread)                    | 2        |   $95.40 |
-| Zoom H2n Audio Recorder                           | 1        |  $160.00 |
-| 3.5mm (1/8") Adaptor Cable (About 2" long)        | 1        |   $10.99 |
-| 3.5mm (1/8") Headphones Splitter                  | 1        |    $3.18 |
-| 3.5mm (1/8") to USB Mic adaptor for GoPro Cameras | 1        |   $19.99 |
-| Slik Sprint Pro II Tripod                         | 1        |   $90.00 |
-|                                                   |          |          |
-|                                                   | Total    | $1292.53 |
+| Item                                                  | Quantity | Price    |
+|-------------------------------------------------------|----------|---------:|
+| GoPro 3+ Black Cameras (Refurbished)                  | 2        |  $700.00 |
+| Lexar 64GB microSDXC UHS-I 633X SD Cards              | 2        |   $34.95 |
+| GoPro Dual Sync Cable (Amazon.com)                    | 1        |  $179.00 |
+| 220 Degree Lenses (M12 Thread)                        | 2        |   $95.40 |
+| Zoom H2n Audio Recorder                               | 1        |  $160.00 |
+| 3.5mm (1/8") Adaptor Cable (About 2" long)            | 1        |   $10.99 |
+| 3.5mm (1/8") Headphones Splitter                      | 1        |    $3.18 |
+| 3.5mm (1/8") Female to 3.5mm Male Right Angle Adapter | 1        |    $7.49 |
+| 3.5mm (1/8") to USB Mic adaptor for GoPro Cameras     | 1        |   $19.99 |
+| Slik Sprint Pro II Tripod                             | 1        |   $90.00 |
+|                                                       |          |          |
+|                                                       | Total    | $1300.02 |
 
 ## Camera Bag Accessories
 
