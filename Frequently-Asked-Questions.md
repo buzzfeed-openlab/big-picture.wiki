@@ -1,5 +1,11 @@
 (about [applying](http://www.buzzfeed.com/amandahickman/join-buzzfeed-open-lab) for an Open Lab fellowship)
 
+> When will you decide?
+
+We're working as fast as we can. Promise! 
+
+Right now (May) we're reading through applications and starting to set up interviews with particularly promising candidates. We've also started to turn down applications that really aren't a good fit for the lab. If you haven't heard from us, it means that we like your proposal enough to keep it in the running. 
+
 > Is it too late to apply?
 
 It is. Sorry! In 2016 we released our call for fellows in early March and the application deadline for Fall 2016 Fellows was May 1, 2016. [Subscribe to our newsletter](http://tinyletter.com/openlab) if you don't want to miss our next call. 
@@ -45,6 +51,12 @@ Yes!  Those are just ideas to prime the pump. I'm 100% sure that there are great
 > Can I just email you my proposal?
 
 No. We actually need you to submit an application. If you really can't do that, let me know what is going on and I'll try to help.
+
+> Do you have any advice about what makes a strong proposal?
+
+First of all, your application should indicate that you've read all of this. Second, cut to the chase! The strongest proposals always say, somewhere right in the cover letter, what you want to do in your fellowship year. 
+
+It's okay to repeat yourself. If your cover letter and your project proposal both contain the same clear one to two sentence snapshot of what you're proposing to do, that's fine. Definitely expand on why you think this is important and demonstrate that you have a clear sense of what it will take to build whatever you are proposing to build, but start with a clear statement about what your project is going to be. 
 
 > How do I ask a question?
 
