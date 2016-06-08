@@ -30,3 +30,6 @@ Laura Poitras has a piece in the current "Astro Noise" show that includes data l
 
 ## Context
 + [This Bin is Following You (QZ)](http://qz.com/112873/this-recycling-bin-is-following-you/)
+
+## TD
++ http://observer.com/2015/09/privacy-art-installation-probe-kit-branger-briz-brannon-dorsey/
