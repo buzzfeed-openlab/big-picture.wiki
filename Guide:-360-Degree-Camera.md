@@ -1,6 +1,10 @@
 # Camera Rig Parts
 
-See also: [Ben's post on the 360 camera's first field test](http://www.buzzfeed.com/tag/gopro_rig) and our [instructions for 3D printing necessary parts](http://www.thingiverse.com/thing:1392134). The lab has an additional handheld 360° camera rig that isn't a complete kit -- it doesn’t have splitters (so you can’t monitor your audio) or extra batteries or a tripod. That second rig is usually in SF
+BuzzFeed Open Lab builds free and open source projects to support innovative reporting and storytelling inside BuzzFeed and beyond. Our low-cost 360° camera rig is the best fit we've found to get quality surround footage with manageable gear that a reporter can use without bringing a whole video crew along. 
+
+Read [Ben's post on the 360 camera's first field test](http://www.buzzfeed.com/tag/gopro_rig) for more insight, or take a look at our [instructions for 3D printing necessary parts](http://www.thingiverse.com/thing:1392134) if you want to start building your own. 
+
+And if you're at BuzzFeed, you can use the cameras! In addition to the complete rig detailed below, the lab has a handheld 360° rig in SF -- it doesn't have splitters (so you can't monitor your audio) or extra batteries or a tripod, but it has everything else. 
 
 ## Price List (As of Feb 2016)
 
