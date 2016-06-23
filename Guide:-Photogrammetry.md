@@ -45,7 +45,7 @@ could reconstruct in a model:
 A sculpture, a famous car, a rare mushroom, a model testing out a new line of clothes, [Jeremy Bentham’s Severed
 Head](https://www.buzzfeed.com/hayleycampbell/this-is-what-dms-are-for).
 
-A famous writer's study, a crime scene, a jail cell, a cave, [the living room of a family devastated by Chicago's homicide epidemic](https://www.buzzfeed.com/albertsamaha/the-short-life-of-deonte-hoard-the-53rd-person-murdered-in-c) or the site of a [horrific prison bus crash](https://www.buzzfeed.com/albertsamaha/the-deadliest-prison-bus-crash-in-texas-history), or any place where giving readers a chance to look around would add to the
+A famous writer's study, a crime scene, a jail cell, a cave, [the living room of a family devastated by Chicago's homicide epidemic](https://www.buzzfeed.com/albertsamaha/the-short-life-of-deonte-hoard-the-53rd-person-murdered-in-c), the inside of a [Pulse nightclub](http://www.tampabay.com/projects/2016/breaking-news/orlando-nightclub-shooting/choice-chance-3d-map/) or the site of a [horrific prison bus crash](https://www.buzzfeed.com/albertsamaha/the-deadliest-prison-bus-crash-in-texas-history), or any place where giving readers a chance to look around would add to the
 story.
 
 We've been using a service called SketchFab to host 3D renderings
