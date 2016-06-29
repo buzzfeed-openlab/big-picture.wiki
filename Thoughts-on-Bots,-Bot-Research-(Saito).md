@@ -1,19 +1,19 @@
-Tachikoma 4: What I'm trying to get across is that humans want their machines to respond like machines.
-Tachikoma 1: Oh, now I get your drift. If we just act a little more robotic...
-Tachikoma 2: We might stand a chance of [humans] liking us!
-Tachikoma 4: Exactly!
-Tachikoma 3: It's the ultimate robot strategy plan!
-All four Tachikomas, in unison: [monotone] We are robots. We are robots. We are robots.
-Tachikoma 3: Aaaaaah I can't do this anymore!
+> **Tachikoma 4:** What I'm trying to get across is that humans want their machines to respond like machines.  
+> **Tachikoma 1:** Oh, now I get your drift. If we just act a little more robotic...  
+> **Tachikoma 2:** We might stand a chance of [humans] liking us!  
+> **Tachikoma 4:** Exactly!  
+> **Tachikoma 3:** It's the ultimate robot strategy plan!  
+> **All four Tachikomas, in unison: **[monotone] We are robots. We are robots. We are robots.  
+> **Tachikoma 3:** Aaaaaah I can't do this anymore!  
 
-Ghost in the Bot
-Art, Politics and Human-Machine Collaboration
+# Ghost in the Bot
+## Art, Politics and Human-Machine Collaboration
 
-Intro
+### Intro
 
 There’s more m2m (machine to machine) communication on the internet than h2h (human to human). Probably more m2h and h2m than we’d like to admit as well. In the series Ghost in the Shell, the Tachikoma (armored robots) are trying to figure out why their superior officer, the major (a human), doesn’t like them. They conclude that they are acting “too human” and they have to act “more robotic,” but also they also feel like they can’t do it... We’re not quite at the point where we have to worry about this kind of conundrum, but the bots operating on social media might be a good precursor to some of these dynamics. Yet, differently from how they’re portrayed in media, the patterns of human-machine collaboration are much less separate and much more intermeshed. It’s not human vs. machine, it’s human and machine. On the path to bot-building, Saito reviewed a lot of the bots that exist. Saito came up with a taxony (see below) and looked at some specialized use cases (novel-writing, protest).
 
-A Bot Taxonomy
+## A Bot Taxonomy
 
 Sourcing Bots: People, Bots and Nature
 
