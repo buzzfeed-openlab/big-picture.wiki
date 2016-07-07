@@ -129,4 +129,13 @@ Suggesting:
 Persisting:
 * https://www.eter9.com/ - art project? service? that automates your facebook profile
 * https://github.com/thricedotted/twitterbot - Thrice Dotted’s template for a twitter bot
-* https://www.narrativescience.com/ - a company that does ‘automatic data textualization’
+* https://www.narrativescience.com/ - a company that does 'automatic data textualization'
+
+# Bots We've Built
+
++ [Colorbot](https://github.com/buzzfeed-openlab/colorbot) is a NodeJS slackbot that assigns color values to common emoji and updates a browser window with colors. Think of it as a mood ring for your slack channel. CS
++ [Simple Slack Bot](https://github.com/buzzfeed-openlab/simple-slack-bot) is a Python Slack bot that responds to search terms (or calls) with responses. There are other Slack bots that do this better, but this is mine. ABH
++ Frisco Bot
+
+
+
