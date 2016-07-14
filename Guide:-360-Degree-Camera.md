@@ -49,26 +49,23 @@ And if you're at BuzzFeed, you can use the cameras! In addition to the complete 
 
 **Camera Operation**
 
-* When both cameras are placed in their red mount, the forward facing camera (notice the forward facing indicator arrow on the mount) also controls the rear facing camera. The two cameras are genlocked (perfectly synchronized). Powering on the forward facing camera also powers on the rear facing camera. Pressing record on the forward facing camera will simultaneously cause both cameras to start recording.
+* When both cameras are placed in their mount the forward facing camera (notice the forward facing indicator arrow on the mount) also controls the rear facing camera. The two cameras are genlocked (perfectly synchronized). Powering on the forward facing camera also powers on the rear facing camera. Pressing record on the forward facing camera will simultaneously cause both cameras to start recording.
 
 **Zoom H2n Audio Recorder**
 
-* Insert into the forward facing GoPro camera’s USB port the USB mini plug dangling off the recorder. Power on the audio recorder. When the GoPros begin recording, the audio from the powered on H2n recorder will automatically record to the forward facing GoPro camera, even if have not begun recording on the H2n! Nonetheless, you should still press record :)
+* Insert into the forward facing GoPro camera’s USB port the USB mini plug dangling off the recorder. Power on the audio recorder. When the GoPros begin recording the audio from the powered on H2n recorder will automatically record to the forward facing GoPro camera, even if you have not hit the record button on the H2n! Nonetheless, you should still press record.
 
 * Monitor audio levels using the available headphone jack. Level adjustments are handled by the silver MIC GAIN knob on the side of the H2n.
 
 **Deleting files from the GoPros**
 * Easy: On your computer, manually delete the video files from each SD card.
 
-* More Difficult: If both cameras are in their red mount, format the SD card of the forward facing camera. This will only format the SD card on the forward facing camera. To format the SD card of the rear facing camera, remove it from the mount, turn on its WiFi, and format it through the GoPro app on your mobile device.
+* More Difficult: If both cameras are in their mount, formating the SD card of the forward facing camera will not format the SD card of the rear facing camera. To format the SD card of the rear facing camera remove it from the mount and then format it.
 
 **Charging the Cameras** 
 
 * Use the two GoPro USB mini cables and plug in the cameras.
-
-**Changing Batteries** 
-
-* Using the tip of a pen, gently release the GoPro cover plates. Then grab the GoPro by its body, not the lens, and pull it straight out from the mount.
+* You may also charge the batteries separately from the cameras. To do so, use the tip of a pen and gently release the GoPro cover plates. Grab the GoPro by its body, not the lens, and pull it straight out from the mount. Next, remove the battery and place it in the charger.
 
 **Default Recording Settings (the settings Ben Kreimer runs on his cameras)**
 
