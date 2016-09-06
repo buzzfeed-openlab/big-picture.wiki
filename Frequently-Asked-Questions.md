@@ -2,9 +2,9 @@
 
 > When will you decide?
 
-We're working as fast as we can. Promise! 
+This was a much longer process than we would have liked, but we will be announcing our final fellows very soon. 
 
-Right now (May) we're reading through applications and starting to set up interviews with particularly promising candidates. We've also started to turn down applications that really aren't a good fit for the lab. If you haven't heard from us, it means that we like your proposal enough to keep it in the running. 
+We got a lot of really impressive applications this year and it was not easy to decide. Not easy at all. 
 
 > Is it too late to apply?
 
