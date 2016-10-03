@@ -1,1 +1,61 @@
-# 3D Printing
+
+## LulzBot Mini
+
+### Overview
+
+Pros:
+
+- Beginner friendly
+- Free CURA software to drive it
+- Auto levels bed, cleans extruder, handles cool-down
+
+Cons:
+
+- Smaller bed
+- Often less precise
+- Fewer advanced settings
+- Hard to find 3mm filament
+- Must be plugged into computer the entire time while printing
+
+### Quick Start
+
+This will walk through printing a simple coaster.
+
+### Tips and Tricks
+
+- extruding too much <video, images>
+- auto leveling video
+
+### Known Problems
+
+- When the extruder moved up and down, a kind of loud and alarming clicking noise comes from gears somewhere. Ben and Wes looked at this but had no idea what was wrong.
+
+
+
+## MakerGear M2
+
+### Overview
+
+Pros: 
+
+- Larger bed
+- Precise
+- 1.7mm filament is easy to find
+- Lots of advanced controls
+- You can start a print, then unplug your computer and do other things
+
+Cons:
+
+- You have to manually level the bed and clean the extruder
+- Simplify 3d software can be... less than simple
+- More precision often means longer prints
+
+
+### Quick Start
+
+### Tips and tricks
+
+- There's an awesome troubleshooting guide here: [https://www.simplify3d.com/support/print-quality-troubleshoting](https://www.simplify3d.com/support/print-quality-troubleshooting/)
+- When printing long thin things, sometimes the first couple layers will stick fine but the print will come unstuck and become misaligned later on. This might be because the fan is cooling the thin parts of the print too quickly causing them to change shape. Try disabling fans all together, or only turning them on well into the print.
+- For large substantial things, it might be tempting to leave the fans off. Unfortunately this can cause things to cool unevenly and warp in strange ways.
+
