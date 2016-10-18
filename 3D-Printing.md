@@ -1,3 +1,4 @@
+[[https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/printers.jpg]]
 
 ## LulzBot Mini
 
@@ -29,7 +30,9 @@ This will walk through printing a simple coaster.
 </div>
 
 To fix, change the "flow %" in CURA:
-
+<div align="left">
+<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/change-flow-percent.png" alt="lulzbot extruding too much" width="512"></img>
+</div>
 
 ### Known Problems
 
