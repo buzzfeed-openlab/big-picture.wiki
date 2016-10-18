@@ -46,6 +46,7 @@ Fortunately, there's tape. It's hard to get onto the bed, but will save you a lo
 
 ### Known Problems
 
+- Sometimes when you press "Control" in CURA it will fail to connect to the Lulzbot. Only known fix is to –sometimes repeatedly– flip the Lulzbot off and on, unplug / plug it back into the computer, and restart CURA.
 - When the extruder moves up and down, a kind of loud and alarming clicking noise comes from gears somewhere. Ben and Wes looked at this but had no idea what was wrong.
 
 
