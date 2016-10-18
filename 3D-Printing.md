@@ -37,7 +37,7 @@ To fix, change the "flow %" in CURA. For most things 89% seems to work pretty we
 
 ### Known Problems
 
-- When the extruder moved up and down, a kind of loud and alarming clicking noise comes from gears somewhere. Ben and Wes looked at this but had no idea what was wrong.
+- When the extruder moves up and down, a kind of loud and alarming clicking noise comes from gears somewhere. Ben and Wes looked at this but had no idea what was wrong.
 
 
 
