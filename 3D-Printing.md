@@ -32,7 +32,16 @@ This will walk through printing a simple coaster.
 To fix, change the "flow %" in CURA. For most things 89% seems to work pretty well, but if your print has large, solid surfaces (> 75mm by 75mm) you might need to bump it down even more (try 87%).
 
 <div align="left">
-<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/change-flow-percent.png" alt="lulzbot extruding too much" width="512"></img>
+<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/change-flow-percent.png" alt="change flow percent" width="512"></img>
+</div>
+
+#### Printing flexible PLA on the Lulzbot?
+It might get stuck to the bed! When it does, it's a huge pain to scrape off!
+
+Fortunately, there's tape.
+
+<div align="left">
+<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/tape.png" alt="tape" width="512"></img>
 </div>
 
 ### Known Problems
