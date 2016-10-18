@@ -78,3 +78,7 @@ Cons:
 - When printing long thin things, sometimes the first couple layers will stick fine but the print will come unstuck and become misaligned later on. This might be because the fan is cooling the thin parts of the print too quickly causing them to change shape. Try disabling fans all together, or only turning them on well into the print.
 - For large substantial things, it might be tempting to leave the fans off. Unfortunately this can cause things to cool unevenly and warp in strange ways.
 
+
+### Known Problems
+
+- Sometimes when you power the MakerGear on it starts to make a horrible grinding noise. Don't print while it's making that noise. Flip it off and on –sometimes repeatedly– until it stops making that noise.
