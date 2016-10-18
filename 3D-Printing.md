@@ -23,8 +23,13 @@ This will walk through printing a simple coaster.
 
 ### Tips and Tricks
 
-- extruding too much <video, images>
-- auto leveling video
+#### Extruding too much?
+<div align="left">
+<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/extruding-too-much.gif" alt="lulzbot extruding too much" width="512"></img>
+</div>
+
+To fix, change the "flow %" in CURA:
+
 
 ### Known Problems
 
