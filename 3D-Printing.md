@@ -75,7 +75,7 @@ Cons:
 ### Tips and tricks
 
 - There's an awesome troubleshooting guide here: [https://www.simplify3d.com/support/print-quality-troubleshoting](https://www.simplify3d.com/support/print-quality-troubleshooting/)
-- When printing long thin things, sometimes the first couple layers will stick fine but the print will come unstuck and become misaligned later on. This might be because the fan is cooling the thin parts of the print too quickly causing them to change shape. Try disabling fans all together, or only turning them on well into the print.
+- When printing long thin things, sometimes the first couple layers will stick fine but the print will come unstuck and become misaligned later on. This might be because the fan is cooling the thin parts of the print too quickly causing them to change shape. Try disabling fans altogether, or only turning them on well into the print.
 - For large substantial things, it might be tempting to leave the fans off. Unfortunately this can cause things to cool unevenly and warp in strange ways.
 
 
