@@ -29,7 +29,8 @@ This will walk through printing a simple coaster.
 <img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/extruding-too-much.gif" alt="lulzbot extruding too much" width="512"></img>
 </div>
 
-To fix, change the "flow %" in CURA:
+To fix, change the "flow %" in CURA. For most things 89% seems to work pretty well, but if your print has large, solid surfaces (> 75mm by 75mm) you might need to bump it down even more (try 87%).
+
 <div align="left">
 <img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/change-flow-percent.png" alt="lulzbot extruding too much" width="512"></img>
 </div>
