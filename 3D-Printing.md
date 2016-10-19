@@ -38,7 +38,7 @@ To fix, change the "flow %" in CURA. For most things 89% seems to work pretty we
 #### Printing flexible PLA on the Lulzbot?
 It might get stuck to the bed! When it does, it's a huge pain to scrape off!
 
-Fortunately, there's tape. It's hard to get onto the bed, but will save you a lot of time in the long run.
+Fortunately, there's kapton tape. It's hard to get onto the bed, but will save you a lot of time in the long run.
 
 <div align="left">
 <img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/tape.png" alt="tape" width="512"></img>
