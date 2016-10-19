@@ -48,8 +48,11 @@ On the left there is a column with settings, which you should check whenever you
 #### Open the Control Window
 Press the "Control" button and a new window should open up + the Lulzbot's fans should make a whirring sound briefly. If the "print" button remains greyed out you'll need to flip the printer off and on again, and possibly restart CURA. See [known problems](#known-problems).
 
+#### Print!
+You don't need to manually level the bed, clean the extruder, or fill in the printing and bed temperatures. Just press "Print" and it should take off!
+
 <div align="left">
-<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/cura-press-control.png" alt="load a model" width="512"></img>
+<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/cura-press-print.png" alt="load a model" width="512"></img>
 </div>
 
 
@@ -84,7 +87,7 @@ Sometimes when you press "Control" in CURA it will fail to connect to the Lulzbo
 When the extruder moves up and down, a kind of loud and alarming clicking noise comes from gears somewhere. Ben and Wes looked at this but had no idea what was wrong.
 
 #### First Layers Not Sticking
-If you're having trouble getting the first couple layers to stick, try pre heating the bed before pushing "print". Westley suspects that the temperature sensor is a little faulty and thinks the bed is done heating before the whole thing has reached a consistent temperature.
+If you're having trouble getting the first couple layers to stick, try pre heating the bed before pushing "Print". Westley suspects that the temperature sensor is a little faulty and thinks the bed is done heating before the whole thing has reached a consistent temperature.
 
 <div align="left">
 <img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/cura-set-bed-temp.png" alt="set bed temp" width="512"></img>
