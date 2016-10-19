@@ -48,6 +48,10 @@ On the left there is a column with settings, which you should check whenever you
 ### Open the Control Window
 Press the "Control" button and a new window should open up + the Lulzbot's fans should make a whirring sound briefly. If the "print" button remains greyed out you'll need to flip the printer off and on again, and possibly restart CURA. See [known problems](#known-problems).
 
+<div align="left">
+<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/cura-press-control.png" alt="finalize settings" width="512"></img>
+</div>
+
 ### Print!
 You don't need to manually level the bed, clean the extruder, or fill in the printing and bed temperatures. Just press "Print" and it should take off!
 
