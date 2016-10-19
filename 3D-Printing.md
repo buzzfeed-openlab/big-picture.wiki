@@ -77,8 +77,18 @@ Fortunately, there's kapton tape. It's hard to get onto the bed, but will save y
 
 ### Known Problems
 
-- Sometimes when you press "Control" in CURA it will fail to connect to the Lulzbot. Only known fix is to –sometimes repeatedly– flip the Lulzbot off and on, unplug / plug it back into the computer, and restart CURA.
-- When the extruder moves up and down, a kind of loud and alarming clicking noise comes from gears somewhere. Ben and Wes looked at this but had no idea what was wrong.
+#### Failure to Connect
+Sometimes when you press "Control" in CURA it will fail to connect to the Lulzbot. Only known fix is to –sometimes repeatedly– flip the Lulzbot off and on, unplug / plug it back into the computer, and restart CURA.
+
+#### Loud Clicking Noise When Extruder Moves Up and Down
+When the extruder moves up and down, a kind of loud and alarming clicking noise comes from gears somewhere. Ben and Wes looked at this but had no idea what was wrong.
+
+#### First Layers Not Sticking
+If you're having trouble getting the first couple layers to stick, try pre heating the bed before pushing "print". Westley suspects that the temperature sensor is a little faulty and thinks the bed is done heating before the whole thing has reached a consistent temperature.
+
+<div align="left">
+<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/cura-set-bed-temp.png" alt="set bed temp" width="512"></img>
+</div>
 
 
 
