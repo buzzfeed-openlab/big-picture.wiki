@@ -22,6 +22,37 @@ Cons:
 
 This will walk through printing a simple coaster.
 
+#### Open Cura & Connect to the Lulzbot
+Make sure the Lulzbot is plugged in and turned on. For this demo, you'll also want to switch to full settings by clicking on "Expert" => "Switch to full settings".
+
+<div align="left">
+<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/cura-full-settings.png" alt="open cura and switch to full settings" width="512"></img>
+</div>
+
+#### Load a Model
+Download an `stl` file (for this demo try [this coaster](https://github.com/WestleyArgentum/3d-models/raw/master/coasters/coaster-1.stl)), press the "Load Model" button in the top, and load it onto the virtual bed in CURA.
+<div align="left">
+<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/cura-load-model.png" alt="load a model" width="512"></img>
+</div>
+
+#### Check Settings
+On the left there is a column with settings, which you should check whenever you print. For this demo, there are two things to configure:
+
+- Make sure the printing and bed temperatures are correct for the filament
+- Set "Flow %" to `89` (the Lulzbot consistently over extrudes, [see below](#extruding-too-much))
+
+<div align="left">
+<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/cura-finalize-settings.png" alt="finalize settings" width="512"></img>
+</div>
+
+#### Open the Control Window
+Press the "Control" button and a new window should open up + the Lulzbot's fans should make a whirring sound briefly. If the "print" button remains greyed out you'll need to flip the printer off and on again, and possibly restart CURA. See [known problems](#known-problems).
+
+<div align="left">
+<img src="https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/cura-press-control.png" alt="load a model" width="512"></img>
+</div>
+
+
 ### Tips and Tricks
 
 #### Extruding too much?
