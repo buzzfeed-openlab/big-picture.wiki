@@ -118,8 +118,6 @@ Cons:
 - More precision often means longer prints
 
 
-## Quick Start
-
 ## Tips and tricks
 
 - There's an awesome troubleshooting guide here: [https://www.simplify3d.com/support/print-quality-troubleshoting](https://www.simplify3d.com/support/print-quality-troubleshooting/)
