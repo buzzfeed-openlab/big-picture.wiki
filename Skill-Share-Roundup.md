@@ -11,6 +11,28 @@
 - Basics of Git, SSH, Secure Communication -- Amanda
 - Basics of Python -- Amanda
 
+
+### Logan
+- Practical machine learning in Python -- how to start finding clusters and making predictions from a dataset, and why you (probably) don't want to use a neural network
+- EE related things, depending on interest (soldering, fabricating a printed circuit board, talking to SPI peripherals from a microcontroller or a raspberry pi, etc)
+- How to use the 3D printers (super easy, super quick session)
+- Numerical computing with NumPy and Julia
+
+### Cathy
+- git & github
+- sql
+- regular expressions
+- setting up your python dev environment (since I just did this & it's fresh in my mind :P)
+- intro to some useful python libraries: csvkit, pandas, requests
+- misc web dev things: bootstrap, jquery, django, highcharts, leaflet, underscore
+
+ 	
+### Saito
+>street projection, projection mapping
+>integration of practice into community groups, political groups and DIY spaces
+>processing
+>scraping/analyzing/responding/generating text from geo-located twitter feeds
+
 ## We Want To Learn
 * Wilderness First Aid
 * social media scraping, intro to python for machine learning and parsing! pretty much that.  -- Caroline
@@ -18,3 +40,14 @@
 - statistical analysis 😳  via python, SQL, regex
 - R
 
+>scraping instagram
+>computational graphic design (rapid icon generation, rapid layout generation)
+>automatic projection mapping
+
+- hardware generally, raspberry pi
+- sending/receiving/processing SMS
+- twitter bots
+- marketing & outreach
+
+- Making web visualizations with D3.js
+- Qualitative research process / how to run user studies
