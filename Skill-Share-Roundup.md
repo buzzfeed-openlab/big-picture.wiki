@@ -1,7 +1,7 @@
 ## Skills We Can Teach
 * D3 -- Lam _Friday_
 * Video basics -- Lam _Friday_
-- Python data munging w/ Pandas and friends + machine learning with Scikit -- Logan + Cathy, _after Lam is back from NY)_
+- Python data munging w/ pandas and friends + machine learning with sklearn -- Logan + Cathy, _after Lam is back from NY_
 * UX, UI design, design thinking, game design, concepts of designing interfaces for machine learning, and baking. -- Caroline
 -  conceptual stuff around journalism: reporting and writing, visual storytelling, how to find stories within data, how to tell them visually, dataviz theory (materials are here: http://lamivo.com/tips.html)  -- Lam
 - video and audio storytelling (from shooting, to editing, to linear storytelling)
