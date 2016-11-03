@@ -2,6 +2,7 @@
 ### Queued Up
 - D3 **-- Lam**
 - Python data munging w/ pandas and friends + machine learning with sklearn -- Logan + Cathy, _after Lam is back from NY_
+- How to use the 3D printers (super easy, super quick session) **-- Logan**
 
 ### TK
 - UX, UI design **-- Caroline**
@@ -19,7 +20,6 @@
 - Basics of Python **-- Amanda**
 - Practical machine learning in Python -- how to start finding clusters and making predictions from a dataset, and why you (probably) don't want to use a neural network **-- Logan**
 - EE related things, depending on interest (soldering, fabricating a printed circuit board, talking to SPI peripherals from a microcontroller or a raspberry pi, etc) **-- Logan**
-- How to use the 3D printers (super easy, super quick session) **-- Logan**
 - Numerical computing with NumPy and Julia **-- Logan**
 - git & github **-- Cathy (and Amanda)**
 - sql **-- Cathy (and Amanda)**
