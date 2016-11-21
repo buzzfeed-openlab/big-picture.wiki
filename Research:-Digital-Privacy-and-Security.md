@@ -12,8 +12,6 @@ https://docs.google.com/document/d/1Ho1ziw7-O0E79LlXFfPkirC_9Y0M8SVDJ7Lioi7j7c0/
 
 
 
-http://datasociety.net/output/best-practices-for-conducting-risky-research/
-
 
 
 ## Fairly Current Guides to Getting Started
@@ -27,9 +25,11 @@ http://datasociety.net/output/best-practices-for-conducting-risky-research/
 * [Security in a Box](https://securityinabox.org/en) is a great collection of resources and context, but keep an eye on publication dates. Some of their content is not super current.
 * [Surveillance Self Defense](https://ssd.eff.org/) is the EFF's modular guide. It's a little hard to find specific information, but they have a lot of great resources. 
 * [Susan McGregor's Digital Security for Journalists](https://www.gitbook.com/book/susanemcg/digital-security-for-journalists/details) is journalism focused and provides a lot of great context, *but* it was published in June of 2014 and hasn't been updated since. Excellent for context and framework, but consider the possibility that there might be better options for actual tools. 
+* Violet Blue's [Smart Girl's Guide to Privacy](http://smartprivacy.tumblr.com/) is actually a book. I haven't looked at it but it comes highly recommended. 
 
 ### Resources for Trainers
 * Level Up
+* [Digital Security training resources for security trainers, Winter 2016 Edition](https://medium.com/@geminiimatt/security-training-resources-for-security-trainers-winter-2016-edition-4d10670ef8d3#.f0q38wnwc)
 
 ## Basic Hygiene
 *Tip of the Week:* If you haven't tackled the basics, start there.
