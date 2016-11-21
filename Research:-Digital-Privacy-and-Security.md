@@ -16,12 +16,13 @@ http://datasociety.net/output/best-practices-for-conducting-risky-research/
 
 
 
-## Getting Started Guides
-[Surveillance Self-Defense Against the Trump Administration](https://theintercept.com/2016/11/12/surveillance-self-defense-against-the-trump-administration/), Micah Lee, _The Intercept_, November 2016
-[A 70-Day Web Security Action Plan for Artists and Activists Under Siege](https://medium.com/@TeacherC/90dayactionplan-ff86b1de6acb) Candace Williams, November 2016
-[Securing Your Digital Life Like a Normal Person](https://medium.com/@mshelton/securing-your-digital-life-like-a-normal-person-a-hasty-and-incomplete-guide-56437f127425#.dzjoen91g) Martin Shelton, November 2016. *Martin is an [OpenNews Fellow at NY Times/Coral](https://opennews.org/what/fellowships/2016meet/#martin) who is working on a PhD on how journalists manage information security.*
+## Fairly Current Guides to Getting Started
+* [Surveillance Self-Defense Against the Trump Administration](https://theintercept.com/2016/11/12/surveillance-self-defense-against-the-trump-administration/), Micah Lee, _The Intercept_, November 2016
+* [A 70-Day Web Security Action Plan for Artists and Activists Under Siege](https://medium.com/@TeacherC/90dayactionplan-ff86b1de6acb) Candace Williams, November 2016 *I don't actually know a ton about Candace, but the suggestions in this post are definitely worth considering.*
+* [Securing Your Digital Life Like a Normal Person](https://medium.com/@mshelton/securing-your-digital-life-like-a-normal-person-a-hasty-and-incomplete-guide-56437f127425#.dzjoen91g) Martin Shelton, November 2016. *Martin is an [OpenNews Fellow at NY Times/Coral](https://opennews.org/what/fellowships/2016meet/#martin) who is working on a PhD on how journalists manage information security.*
 
-https://tinfoil.press/
+### Other resources
+[Tinfoil Press](https://tinfoil.press/) is a wide ranging message board network that 
 
 ## Get Signal
 *Tip of the Week:* Text messages are really easy to encrypt.
@@ -37,7 +38,7 @@ And then a few other places to take stock: what is public in your ...
 + Facebook account? 
 + WHOIS records (if you own a domain)?
 
-Note: I use a fake birthday when I register for sites that ask for it. I usually use the same fake birthday, so I can remember it when I need to. It's nice when all your friends know it is your birthday -- 🎂🎉🎂🎉 and all -- but consider dialing back a little.
+Note: I use a fake birthday when I register for sites that ask for it. I usually use the same fake birthday, so I can remember it when I need to. It's nice when all your friends know it is your birthday -- 🎂🎉🎂🎉 and all -- but consider what you're trading. 
 
 
 
