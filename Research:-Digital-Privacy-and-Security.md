@@ -22,7 +22,21 @@ http://datasociety.net/output/best-practices-for-conducting-risky-research/
 * [Securing Your Digital Life Like a Normal Person](https://medium.com/@mshelton/securing-your-digital-life-like-a-normal-person-a-hasty-and-incomplete-guide-56437f127425#.dzjoen91g) Martin Shelton, November 2016. *Martin is an [OpenNews Fellow at NY Times/Coral](https://opennews.org/what/fellowships/2016meet/#martin) who is working on a PhD on how journalists manage information security.*
 
 ### Other resources
-[Tinfoil Press](https://tinfoil.press/) is a wide ranging message board network that 
+* [Best Practices for Conducting Risky Research and Protecting Yourself from Online Harassment](http://datasociety.net/output/best-practices-for-conducting-risky-research/) is, as the title suggests, written for researchers and focused on harassment, but it includes excellent resources on protecting from doxxing. October 2016
+* [Tinfoil Press](https://tinfoil.press/) is a wide ranging message board network that covers surveillance topics.
+* [Security in a Box](https://securityinabox.org/en) is a great collection of resources and context, but keep an eye on publication dates. Some of their content is not super current.
+* [Surveillance Self Defense](https://ssd.eff.org/) is the EFF's modular guide. It's a little hard to find specific information, but they have a lot of great resources. 
+* [Susan McGregor's Digital Security for Journalists](https://www.gitbook.com/book/susanemcg/digital-security-for-journalists/details) is journalism focused and provides a lot of great context, *but* it was published in June of 2014 and hasn't been updated since. Excellent for context and framework, but consider the possibility that there might be better options for actual tools. 
+
+### Resources for Trainers
+* Level Up
+
+## Basic Hygiene
+*Tip of the Week:* If you haven't tackled the basics, start there.
+
+Set up two factor authentication for most services. 
+
+Update your OS and installed software regularly. 
 
 ## Get Signal
 *Tip of the Week:* Text messages are really easy to encrypt.
@@ -32,7 +46,9 @@ That's easy. Just do it. I find it hard to use for calls (they get choppy) but f
 ## Doxx Yourself
 *Tip of the Week:* Doxx yourself before someone else does. 
 
-Do you know what information about you is available online? <https://www.privacyrights.org/> is a good place to start sorting that out. 
+Do you know what information about you is available online? <https://www.privacyrights.org/> is a good place to start sorting that out. Especially their list of [People Search & Data Brokers](https://www.privacyrights.org/topics/13).
+
++ [Intelius](https://www.intelius.com/), Pipl, Peekyou, [Spokeo](http://www.spokeo.com/)
 
 And then a few other places to take stock: what is public in your ...
 + Facebook account? 
