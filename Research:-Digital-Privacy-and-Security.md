@@ -1,18 +1,12 @@
-Some core principles:
+# Core principles:
 
 Software changes. But having clarity about what you can protect and how you can protect it will serve you well even as software changes.
 
-## Resources
+There are a lot of good questions you can ask about [how to choose tools](https://ssd.eff.org/en/playlist/online-security-veteran#choosing-your-tools). Don't let all those questions stand in the way of getting started. 
 
-[Susan McGregor's Digital Security for Journalists](https://www.gitbook.com/book/susanemcg/digital-security-for-journalists/details)
-Violet Blue's "Smart Girl's Guide to Privacy"
-
-
-https://docs.google.com/document/d/1Ho1ziw7-O0E79LlXFfPkirC_9Y0M8SVDJ7Lioi7j7c0/edit
-
-
-
-
+Threat modeling is smart and it is worth thinking about your specific circumstances, but you should also keep in mind that normalizing privacy and encryption goes a long way towards making it possible for other people to communicate securely. 
+1. Using software builds community around software and community is core to success. The more people there are using a particular tool, the more usable it is. If you don't believe me, [I can explain](http://velociraptor.info/notes/wp-content/uploads/2010/09/foss.pdf).
+2. If the only people bothering with encryption are dissidents who have something to hide, then encryption itself is a sure sign that you're up to no good. You can protect other people's right to dissent by encrypting your own mundane conversations. 
 
 ## Fairly Current Guides to Getting Started
 * [Surveillance Self-Defense Against the Trump Administration](https://theintercept.com/2016/11/12/surveillance-self-defense-against-the-trump-administration/), Micah Lee, _The Intercept_, November 2016
@@ -30,13 +24,12 @@ https://docs.google.com/document/d/1Ho1ziw7-O0E79LlXFfPkirC_9Y0M8SVDJ7Lioi7j7c0/
 ### Resources for Trainers
 * Level Up
 * [Digital Security training resources for security trainers, Winter 2016 Edition](https://medium.com/@geminiimatt/security-training-resources-for-security-trainers-winter-2016-edition-4d10670ef8d3#.f0q38wnwc)
+* [Tactical Tech’s Training Curriculum](https://myshadow.org/train)
 
 ## Basic Hygiene
 *Tip of the Week:* If you haven't tackled the basics, start there.
 
-Set up two factor authentication for most services. 
-
-Update your OS and installed software regularly. 
+Set up two factor authentication for most services, update your OS and installed software regularly, install [Privacy Badger](https://www.eff.org/privacybadger) or an ad blocker. 
 
 ## Get Signal
 *Tip of the Week:* Text messages are really easy to encrypt.
