@@ -55,3 +55,11 @@ I resisted this for a long (long) time because the idea of storing my passwords 
 
 I went with [KeePass, on Martin Shelton's advice](https://medium.com/@mshelton/keypass-for-beginners-dc8adfcdad54#.q6rytpija) because I'm willing to put up with some inconvenience if it means I have (a little more) confidence in the security of my key store.
 
+# Threat Modeling for Journalists
+
+Threat modeling is a useful exercise if your primary concern is protecting your own privacy and integrity. But don't underestimate the value of solidarity in all this. Plus, people change and our threat models change. The more you can incorporate as basic hygiene, the easier it is to take stock when your landscape changes radically.  
+
+Nonetheless, your current threat model is a good place to start to prioritize. 
+[This is a good starting point](https://onlinejournalismblog.com/2014/07/17/three-examples-of-different-threat-models/)
+
+Nutrition is a good analogy. You're almost always better off making gradual, lasting changes to your eating habits than going on a temporary diet that you'll drop once you reach your goal. And if you are allergic to peanuts and just got diagnosed with diabetes and you'd really like to lose weight (for the sake of your appearance) and you're interested in trying to eliminate meat from your diet (for the sake of your own morals), you probably want to start by adapting your diet to your potentially fatal allergy and your diabetes. And then you can slowly sort out portion control and snacking without raining havoc on your blood sugar. Eliminate meat while giving yourself permission to have a salad with chicken in it if the only vegetarian option is creamy mac and cheese. Eventually it will feel second nature, but at first? No way. 
