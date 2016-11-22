@@ -5,6 +5,7 @@ Software changes. But having clarity about what you can protect and how you can 
 There are a lot of good questions you can ask about [how to choose tools](https://ssd.eff.org/en/playlist/online-security-veteran#choosing-your-tools). Don't let all those questions stand in the way of getting started. 
 
 Threat modeling is smart and it is worth thinking about your specific circumstances, but you should also keep in mind that normalizing privacy and encryption goes a long way towards making it possible for other people to communicate securely. 
+
 1. Using software builds community around software and community is core to success. The more people there are using a particular tool, the more usable it is. If you don't believe me, [I can explain](http://velociraptor.info/notes/wp-content/uploads/2010/09/foss.pdf).
 2. If the only people bothering with encryption are dissidents who have something to hide, then encryption itself is a sure sign that you're up to no good. You can protect other people's right to dissent by encrypting your own mundane conversations. 
 
