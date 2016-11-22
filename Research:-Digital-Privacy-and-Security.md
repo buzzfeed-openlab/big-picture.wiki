@@ -49,5 +49,8 @@ And then a few other places to take stock: what is public in your ...
 
 Note: I use a fake birthday when I register for sites that ask for it. I usually use the same fake birthday, so I can remember it when I need to. It's nice when all your friends know it is your birthday -- 🎂🎉🎂🎉 and all -- but consider what you're trading. 
 
+## Set Up A Password Manager
+I resisted this for a long (long) time because the idea of storing my passwords with a third party didn't sit right with me, but a series of conversations with some very smart privacy and digital security trainers convinced me that even centralized proprietary services (Okta, LastPass, 1Password) are better than using the same password over and over and keeping it on a sticky note under your keyboard.
 
+I went with [KeePass, on Martin Shelton's advice](https://medium.com/@mshelton/keypass-for-beginners-dc8adfcdad54#.q6rytpija) because I'm willing to put up with some inconvenience if it means I have (a little more) confidence in the security of my key store.
 
