@@ -1,47 +1,67 @@
+
 # CURATED DATA VIS INSPIRATION
+
 ## Data Visualizations that are not Directly Applicable
+
 ### Infrastructure/Machine Visualization:
+
 * http://www.aaronkoblin.com/work/flightpatterns/
 * http://www.daito.ws/work/traders.html#4 - so sick
+
 ### Data as Physical Sculpture:
+
 * http://escdesign.net/index.php?/ongoing/video-test/
 * http://www.timschwartz.org/card-catalog/
 * http://www.timschwartz.org/modern-methods-of-book-composition/
+
 ## Data Visualizations that are Directly Applicable
+
 ### Abstraction of Environmental Data:
+
 * http://hint.fm/wind/ - classic wind map
 * https://www.windyty.com - look we have a typhoon coming!
 * http://www.tegabrain.com/KiloWatt-Hours - tega brain, energy usage clock
 * http://infosthetics.com/archives/2009/11/tomorrows_weather_building-size_data_sculpture_predicting_the_weather.html - forecasting data, not the past
 * http://www.livinglightseoul.net/ - pavilion air quality
 * http://www.lab-au.com/#!binarywaves/c23hl - rotating panels responding to the invisible
+
 ### Abstractions of Quantity/Frequency:
+
 * http://www.timschwartz.org/world-conspiracy/ - world conspiricy map
 * http://www.creativeapplications.net/javascript-2/every-day-of-my-life-by-marcin-ignac/ - every day of my life
 * http://salavon.com/work/AmericanVarietalGSA/
+
 ### Motion Response / Motion Capture / Data Capture (over time) / Temporal [refine later]
+
 * michael wesley - long exposure, video capture and layering
 * http://salavon.com/work/76Blowjobs/
 * http://salavon.com/work/MtvsTop10/
 * http://www.designboom.com/art/seiko-mikami-desire-of-codes-installation/ <-- (we could make our installation be like a big insect Nausicaa style)(?) (+remix) http://www.idd.tamabi.ac.jp/~mikami/artworks/index.html
-http://infosthetics.com/archives/2006/10/auraorb_ambient_notification_visualization_display.html - only displays stuff when you look at it
+* http://infosthetics.com/archives/2006/10/auraorb_ambient_notification_visualization_display.html - only displays stuff when you look at it
+
 ## Data Visualizations for People in Group
+
 ### Sally (Sonification/Music Visualization):
+
 * https://flowingdata.com/2015/02/13/audio-landscape/ - don't think this is good, but think we should have it in mind
 * http://phantomterrains.com/
 * http://eyebeam.org/blogs/peterkaiser/project-residents-kenneth-kirschner-and-joshue-ott-release-variant-interactive-ios - music viz
 * http://gizmodo.com/listen-to-the-purring-electromagnetic-weirdness-of-mus-1459777745?trending_test_two_c&utm_expid=66866090-68.hhyw_lmCRuCTCg0I2RHHtw.3 - music from mushroom, soundcloud: https://soundcloud.com/sasaspacal/mycophone_unison_first_sounds
 * https://www.youtube.com/watch?v=8ZQ4VmicDeM - the curve (birds+guitars)
 * https://vimeo.com/7563811 - motion tracking fish
-http:* //infosthetics.com/archives/2005/02/sonic_city.html <-- sound suit
+* http://infosthetics.com/archives/2005/02/sonic_city.html <-- sound suit
 * http://infosthetics.com/archives/2007/01/heart_beat_chamber_orchestra.html - heartbeat musicians
 * http://infosthetics.com/archives/2005/08/cloud_harp_1.html - cloud harp + a different cloud harp: https://vimeo.com/5235502 (sounds like mushrooms)
+
 ### David (Biology/Ecology):
+
 * http://www.lozano-hemmer.com/videos.php?id=pulse_room - Lorezo-Hemmer Pulse Room
 * http://goldberg.berkeley.edu/garden/Ars/ - telegarden
 * http://www.designboom.com/art/colorful-pigeons-amongst-a-flock-of-grey-at-the-venice-biennale/ - dying pigeons
 webs woven by spiders given drugs - drugs for brian
+
 ### Ari (Language):
+
 * http://www.sosolimited.com/work/set-top-box/ - bananaz text analysis display
 * http://www.sosolimited.com/work/innovation-clock/ - innovation clock
 * http://o-c-r.org/portfolio/and-thats-the-way-it-is/ - good text on building
@@ -53,11 +73,15 @@ webs woven by spiders given drugs - drugs for brian
 * https://vimeo.com/118919656 - pretty
 * https://vimeo.com/113240712 - NYT
 * https://vimeo.com/147750272
-* Chihao (Politics/Dialogue):
+
+## Chihao (Politics/Dialogue):
+
 * http://www.sosolimited.com/work/reconstitution-2008/ - remix of the debates
 * http://infosthetics.com/archives/2012/12/orgorgchart_the_dynamic_organization_of_an_organization.html 
 * https://vimeo.com/147750272
+
 ## Interfaces (Architecture) & Spectacles (no content, but big and large and amazing) [Formalism]:
+
 * http://www.unnumberedsparks.com/ - visually compelling, on a structure
 * http://marcinignac.com/projects/be-amazed/ - where people are (relevant)
 * https://www.youtube.com/watch?v=isIGLaYU1sw <- more manabe (dance with lasers)
@@ -69,7 +93,9 @@ webs woven by spiders given drugs - drugs for brian
 * http://infosthetics.com/archives/2006/08/enteractive_interactive_bilding_facade.html - architecture pattern
 * http://www.mix-m.org/artist.asp?ref=1 - physical digital space simul (virtual building correlated to actual building) [NOT SPECTACULAR]
 * http://sosolimited.com/work/patterned-by-nature/
+
 # Artists:
+
 * http://www.timschwartz.org/
 * http://salavon.com/
 * http://salavon.com/work/Homes/
