@@ -40,13 +40,15 @@ That's easy. Just do it. I find it hard to use for calls (they get choppy) but f
 ## Doxx Yourself
 *Tip of the Week:* Doxx yourself before someone else does. 
 
-Do you know what information about you is available online? <https://www.privacyrights.org/> is a good place to start sorting that out. Especially their list of [People Search & Data Brokers](https://www.privacyrights.org/topics/13).
-
-+ Look yourself up on [Intelius](https://www.intelius.com/), Pipl, [PeekYou](http://www.peekyou.com/), [Spokeo](http://www.spokeo.com/) to get a sense of what is out there.
+Look yourself up on [Intelius](https://www.intelius.com/), Pipl, [PeekYou](http://www.peekyou.com/), [Spokeo](http://www.spokeo.com/) to get a sense of what is out there.
 
 And then a few other places to take stock: what is public in your ...
 + Facebook account? 
 + WHOIS records (if you own a domain). I changed the domains I own so that my home address is not attached to them. 
+
+There are some things you can't hide. Voter registration is public information, as are many real estate registries.
+
+<https://www.privacyrights.org/> is a good resource, especially their list of [People Search & Data Brokers](https://www.privacyrights.org/topics/13).
 
 Note: I use a fake birthday when I register for sites that ask for it. I usually use the same fake birthday, so I can remember it when I need to. It's nice when all your friends know it is your birthday -- 🎂🎉🎂🎉 and all -- but consider what you're trading. 
 
