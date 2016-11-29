@@ -30,7 +30,7 @@
 ## Basic Hygiene
 *Tip of the Week:* If you haven't tackled the basics, start there.
 
-_a: _Set up two factor authentication for most services, _b:_ make sure that you're updating your OS and installed software regularly, _c:_ install [Privacy Badger](https://www.eff.org/privacybadger) or an ad blocker. _d:_ Make sure there's a lock on your phone screen. 
+_a:_ Set up two factor authentication for most services, _b:_ make sure that you're updating your operating system and installed software regularly, _c:_ install [Privacy Badger](https://www.eff.org/privacybadger) or an ad blocker. _d:_ Make sure there's a lock on your phone screen. 
 
 
 
