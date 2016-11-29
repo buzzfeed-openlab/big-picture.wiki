@@ -59,6 +59,12 @@ I resisted this for a long (long) time because the idea of storing my passwords 
 
 I went with [KeePass, on Martin Shelton's advice](https://medium.com/@mshelton/keypass-for-beginners-dc8adfcdad54#.q6rytpija) because I'm willing to put up with some inconvenience if it means I have (a little more) confidence in the security of my key store.
 
+## Encrypting Email
+
+Sad truth: there are not good tools for encrypting email without dropping down to the command line. [Mailvelope](https://www.mailvelope.com/) is designed to work for webmail, but it can be super hard to use. Enigmail is a Thunderbird plugin but I found it, also, pretty hard to set up and manage. EFF's Surveillance Self Defense has some [resources on setting up Enigmail](https://ssd.eff.org/en/module/introduction-public-key-cryptography-and-pgp) though. 
+
+Recommended Reading: [Introduction to Public Key Cryptography](https://ssd.eff.org/en/module/introduction-public-key-cryptography-and-pgp) for a great introduction to what is happening under the hood or [Why Email Encryption Matters](https://level-up.cc/curriculum/safer-communication/pgp-gpg-email-encryption/input/why-email-encryption-matters/) for context on email. 
+
 # Threat Modeling for Journalists
 
 Threat modeling is a useful exercise if your primary concern is protecting your own privacy and integrity. But don't underestimate the value of solidarity in all this. Plus, people change and our threat models change. The more you can incorporate as basic hygiene, the easier it is to take stock when your landscape changes radically.  
