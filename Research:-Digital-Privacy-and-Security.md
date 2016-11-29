@@ -1,10 +1,10 @@
 # Core principles:
 
-Software changes. But having clarity about what you can protect and how you can protect it will serve you well even as software changes.
+1) Software changes. Clarity about what you can protect and how you can protect it will serve you well even as the individual tools evolve. 
 
-There are a lot of good questions you can ask about [how to choose tools](https://ssd.eff.org/en/playlist/online-security-veteran#choosing-your-tools). Don't let all those questions stand in the way of getting started. 
+2) There are a lot of good questions you can ask about [how to choose tools](https://ssd.eff.org/en/playlist/online-security-veteran#choosing-your-tools). Don't let all those questions stand in the way of getting started. 
 
-Threat modeling is smart and it is worth thinking about your specific circumstances, but you should also keep in mind that normalizing privacy and encryption goes a long way towards making it possible for other people to communicate securely. 
+3) Threat modeling is smart and it is worth thinking about your specific circumstances, but you should also keep in mind that normalizing privacy and encryption goes a long way towards making it possible for other people to communicate securely. 
 
 1. Using software builds community around software and community is core to success. The more people there are using a particular tool, the more usable it is. If you don't believe me, [I can explain](http://velociraptor.info/notes/wp-content/uploads/2010/09/foss.pdf).
 2. If the only people bothering with encryption are dissidents who have something to hide, then encryption itself is a sure sign that you're up to no good. You can protect other people's right to dissent by encrypting your own mundane conversations. 
@@ -23,14 +23,16 @@ Threat modeling is smart and it is worth thinking about your specific circumstan
 * Violet Blue's [Smart Girl's Guide to Privacy](http://smartprivacy.tumblr.com/) is actually a book. I haven't looked at it but it comes highly recommended. 
 
 ### Resources for Trainers
-* Level Up
+* [Level Up](https://level-up.cc/) has great curricula pieces you can adapt, mix, match.
 * [Digital Security training resources for security trainers, Winter 2016 Edition](https://medium.com/@geminiimatt/security-training-resources-for-security-trainers-winter-2016-edition-4d10670ef8d3#.f0q38wnwc)
 * [Tactical Tech’s Training Curriculum](https://myshadow.org/train)
 
 ## Basic Hygiene
 *Tip of the Week:* If you haven't tackled the basics, start there.
 
-Set up two factor authentication for most services, update your OS and installed software regularly, install [Privacy Badger](https://www.eff.org/privacybadger) or an ad blocker. 
+_a: _Set up two factor authentication for most services, _b:_ make sure that you're updating your OS and installed software regularly, _c:_ install [Privacy Badger](https://www.eff.org/privacybadger) or an ad blocker. _d:_ Make sure there's a lock on your phone screen. 
+
+
 
 ## Get Signal
 *Tip of the Week:* Text messages are really easy to encrypt.
