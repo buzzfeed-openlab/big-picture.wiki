@@ -1,1 +1,0 @@
-<https://github.com/buzzfeed-openlab/big-picture/wiki/Guide:-Photogrammetry>
