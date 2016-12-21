@@ -1,7 +1,7 @@
 ## Overview
 BuzzFeed Open Lab develops free and open source projects to support innovative reporting and storytelling in newsrooms and communities. Surveillance Box is a cost efficient way to tell a story with video snippets which have been triggered by sensors as opposed to traditional human interaction. The snippets can be captured in one sitting or over the course of several days. Later, the footage can be edited together and set to music to share the story of a family or friendly gathering. The prototype here is housed in holiday packaging for subtle documentation near a Christmas tree.
 
-A complete instructional and link to build your own Motion-Sensor Surveillance Box will follow shortly.
+A complete instructional (including set-by-step photos and link) to build your own Motion-Sensor Surveillance Box will follow shortly.
 
 ### How it Works
 The Surveillance Box is a tier of gift boxes housing a microcomputer which powers a connected infrared camera. The quarter-sized camera module is taped to the side of the middle box and rests against a pin-hole cut out. The computer runs a python script using image arithmetic to detect motion within a specified range. The image arithmetic eliminates the need for physical sensors and instead makes the camera do the detection through a math equation. The camera looks for a delta between images until it calculates reaches assigned threshold. At the threshold, it considers this a detection of motion, launches into preview mode and records that preview for 40 seconds. Else, it continues the same calculation infinitely.
