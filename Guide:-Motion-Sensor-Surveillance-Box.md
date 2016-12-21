@@ -28,7 +28,7 @@ This project was created with the following questions in mind:
 
 ## User Guide
 
-###Establish VNC Connection over WiFi between your machine and Raspberry Pi (RPi).
+###Establish VNC WiFi Connection Between Viewer & Host (Raspberry Pi (RPi)).
 
 1. Download & install RealVNC Viewer.
 2. Identify camera pinhole in middle box. Place gift set under the tree with a good view and near an outlet.
