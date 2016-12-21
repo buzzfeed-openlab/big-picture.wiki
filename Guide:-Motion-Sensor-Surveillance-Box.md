@@ -1,13 +1,15 @@
 ## Overview
 BuzzFeed Open Lab develops free and open source projects to support innovative reporting and storytelling in newsrooms and communities. Surveillance Box is a cost efficient way to tell a story with video snippets which have been triggered by sensors as opposed to traditional human interaction. The snippets can be captured in one sitting or over the course of several days. Later, the footage can be edited together and set to music to share the story of a family or friendly gathering. The prototype here is housed in holiday packaging for subtle documentation near a Christmas tree.
 
+A complete instructional and link to build your own Motion-Sensor Surveillance Box will follow shortly.
+
 ### How it Works
 The Surveillance Box is a tier of gift boxes housing a microcomputer which powers a connected infrared camera. The quarter-sized camera module is taped to the side of the middle box and rests against a pin-hole cut out. The computer runs a python script using image arithmetic to detect motion within a specified range. The image arithmetic eliminates the need for physical sensors and instead makes the camera do the detection through a math equation. The camera looks for a delta between images until it calculates reaches assigned threshold. At the threshold, it considers this a detection of motion, launches into preview mode and records that preview for 40 seconds. Else, it continues the same calculation infinitely.
 
 ### How One Connects
 The microcomputer can run without a display, keyboard and mouse (known as “headless”) following initial configuration in a new location. The accessories are initially required in order to connect to the new location’s WiFi network and institute remote access. Once remote access has been established all functions of the microcomputer will be executable from a designated desktop or notebook on the same network. Remotely sharing a computer’s desktop is achieved through a process called virtual network computing (VNC).
 
-VNC requires a client, host and viewer. The client is usually a web application or a piece of software while the host and viewer refer to the connecting computer and destination computer, respectively. VNC allows full operation of the hosting machine as if it were one of the many desktops on your own computer. With VNC there is little concerns around digital storage on the host machine because files can seamlessly be transferred between the two machines.
+VNC requires a client, host and viewer. The client is usually a web application or a piece of software while the host and viewer refer to the connecting computer and destination computer, respectively. VNC allows full operation of the hosting machine as if it were one of the many desktops on your own computer. With VNC there is little concerns around digital storage on the host machine because files can seamlessly be transferred between host and viewer.
 
 ### Project Goals
 This project was created with the following questions in mind:
@@ -39,9 +41,9 @@ This project was created with the following questions in mind:
 ###Launching the motion detection script.
 
 1. With RPi accessories removed, VNC to the RPi desktop.
-2. Navigate to folders. PATH:
-3. Double click the python script to open.
-4. From the Run menu, select Run.
+2. Navigate to folders. PATH:user/pi/santa_cam/raspxmas.py
+3. Double click the python script to open (raspxmas.py).
+4. From the Run menu, select 'Run Module'.
 5. The script will initially detect a false positive and launch into record and preview mode for 1 minute. (Preview mode only happens when launching the script directly from the Raspberry Pi.)
 6. Next, the program will record for one minute following detection of motion. Video files will save to that same folder.
 
