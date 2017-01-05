@@ -21,6 +21,7 @@
 * [Surveillance Self Defense](https://ssd.eff.org/) is the EFF's modular guide. It's a little hard to find specific information, but they have a lot of great resources. 
 * [Susan McGregor's Digital Security for Journalists](https://www.gitbook.com/book/susanemcg/digital-security-for-journalists/details) is journalism focused and provides a lot of great context, *but* it was published in June of 2014 and hasn't been updated since. Excellent for context and framework, but consider the possibility that there might be better options for actual tools. 
 * Violet Blue's [Smart Girl's Guide to Privacy](http://smartprivacy.tumblr.com/) is actually a book. I haven't looked at it but it comes highly recommended. 
+* I haven't watched Jonathan Stray's [Pratical Digital Security for Journalists](https://www.youtube.com/watch?v=kcHTFnwpngY) but someone called it "awesome," so. 
 
 ### Resources for Trainers
 * [Level Up](https://level-up.cc/) has great curricula pieces you can adapt, mix, match.
@@ -69,6 +70,24 @@ Other tools:
 + Tutanota (also a free encrypted mail service)
 
 Recommended Reading: [Introduction to Public Key Cryptography](https://ssd.eff.org/en/module/introduction-public-key-cryptography-and-pgp) for a great introduction to what is happening under the hood or [Why Email Encryption Matters](https://level-up.cc/curriculum/safer-communication/pgp-gpg-email-encryption/input/why-email-encryption-matters/) for context on email. 
+
+## Sharing Documents and Editing Collaboratively
+
+Two factor authentication is great for keeping h@x0rz out of your Google Docs, but if your threat model includes subpoenas, you're dependent on Google's subpoena policy. And a related but distinct problem is that, while Dropbox is a superhandy way to make sure you have access to your files from as many computers as you use, storing unencrypted files on Dropbox is definitely perilous, from a privacy standpoint. 
+
+Full disclosure: I have used Dropbox to coordinate two mortgage applications. Scanned every last bit of personal financial data and organized it into folders. I deleted those files recently, but I didn't [purge](https://www.dropbox.com/help/8423) them yet. Will do that.
+
+I asked around about good answers to both questions (secure collaborative editing; secure storage between computers) and got the following suggestions, which I haven't yet looked closely at. Keeping these notes are edited some from the original but for the moment I'm just cutting and pasting...
+
+> [Cryptpad](https://beta.cryptpad.fr/pad/) is an encrypted Etherpad clone. Their system encrypts documents in your browser before uploading them to the server. Your decryption key is incorporated into the URL, but not stored (it's tucked into the [fragment identifier](https://en.wikipedia.org/wiki/Uniform_Resource_Locator) -- the portion of the URL after the # -- so the only way to decrypt the page is with the full URL. Their [privacy policy](https://beta.cryptpad.fr/privacy.html) is pretty good, but it is definitely conceivable that they could be hacked or otherwise compelled to add malicious code that would circumvent their own encryption by grabbing the fragment identifier. Still: it is one interesting option for collaborative document editing. 
+
+> [CrypTag Notes](https://www.patreon.com/posts/7643700) is a shared note-taking app that is open source and uses end-to-end encryption.  Instead of a centralized server (most services, including Google Docs, Cryptpad, Signal use a centralized server), CrypTag Notes lets you decide how and where to store notes. So you can use it with a file-syncing service (like Dropbox), over [Sandstorm](https://apps.sandstorm.io/app/mkq3a9jyu6tqvzf7ayqwg620q95p438ajs02j0yx50w2aav4zra0) or on your own server. You can run it over Tor, which wouldn't protect the data in a file but would anonymize contributors. Big drawback: only one person can edit at a time. Big advantage: it's a desktop app, first. So you don't have to trust anyone with data storage, you just need good key hygiene. It's still rough around the edges, but it's very useful and usable in its current form.
+
+[BoxCryptor](https://www.boxcryptor.com/en) seems like a very usable solution for encrypting files that you're storing on Dropbox. Not a collaboration tool, but great if you're using Dropbox as your default file server. It's proprietary, though, and though Lifehacker likes it, I haven't found any endorsements that impress me.
+
+> [Cryptomator](https://cryptomator.org/) is free and open source and very similar to Boxcryptor. It could use some usability/UX help for sure, but it seems to work OK.
+
+
 
 # Threat Modeling for Journalists
 
