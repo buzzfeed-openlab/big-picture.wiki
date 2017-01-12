@@ -91,9 +91,11 @@ I asked around about good answers to both questions (secure collaborative editin
 
 # Threat Modeling for Journalists
 
-Threat modeling is a useful exercise if your primary concern is protecting your own privacy and integrity. But don't underestimate the value of solidarity in all this. Plus, people change and our threat models change. The more you can incorporate as basic hygiene, the easier it is to take stock when your landscape changes radically.  
+Most digital privacy workshops and curricula start with a conversation about "threat modeling": articulating what "threats" to your privacy, or the integrity or security of your data you're concerned about and then assessing the ways in which you're vulnerable to those threats. If you're not familiar with the concept, [EFF has a great introduction to threat modeling](https://ssd.eff.org/en/module/introduction-threat-modeling). 
 
-Nonetheless, your current threat model is a good place to start to prioritize. 
+Consider solidarity when you're taking stock of your digital privacy. The more we all encrypt our private conversations, the less suspicious it is when two people who genuinely need privacy begin an encrypted conversation. And the more we all use tools that protect or respect our privacy, the more accessible those tools are to other users. 
+
+Plus, people change and our threat models change. The more you can incorporate as basic hygiene, the easier it is to take stock when your landscape changes radically.  
+
+All of that said, your current threat model is a good place to start to prioritize. 
 [This is a good starting point](https://onlinejournalismblog.com/2014/07/17/three-examples-of-different-threat-models/)
-
-Nutrition is a good analogy. You're almost always better off making gradual, lasting changes to your eating habits than going on a temporary diet that you'll drop once you reach your goal. And if you are allergic to peanuts and just got diagnosed with diabetes and you'd really like to lose weight (for the sake of your appearance) and you're interested in trying to eliminate meat from your diet (for the sake of your own morals), you probably want to start by adapting your diet to your potentially fatal allergy and your diabetes. And then you can slowly sort out portion control and snacking without raining havoc on your blood sugar. Eliminate meat while giving yourself permission to have a salad with chicken in it if the only vegetarian option is creamy mac and cheese. Eventually it will feel second nature, but at first? No way. 
