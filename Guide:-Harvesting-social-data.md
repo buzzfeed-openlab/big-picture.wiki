@@ -19,4 +19,13 @@ Many stories lay dormant in the vast amounts of data produced by everyday consum
 
 ### Scraping the web
 
+(To come soon)
+
 ### Using APIs
+
+1. Start by getting developer oauth credentials from Twitter: [https://apps.twitter.com/] (https://apps.twitter.com/)
+If you don’t already have Python installed, start by getting [Python up and running](http://docs.python-guide.org/en/latest/starting/installation/).
+2. Also, if you don’t already have a favorite package manager, you should also make sure you have pip.
+3. Install tweepy: `pip install tweepy`
+4. Copy tweet_dumper.py to wherever you keep your scripts. Edit it to include your developer oauth credentials at the top and the username you want to scrape at the bottom. (Thank you to Quartz Things reporter David Yanofsky for the original script.)
+5. Run it with run `python scrapername.py` to generate a csv of tweets.
