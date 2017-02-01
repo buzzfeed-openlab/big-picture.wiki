@@ -4,28 +4,28 @@ At present, most journalists treat social sources like they would any other — 
 
 Many stories lay dormant in the vast amounts of data produced by everyday consumers. Here's a guide and tool box that may help you. 
 
-## What you can harvest
+## How to get the data
 
+### What data you can get with the scripts from the Open Lab
 
-### Dissecting a data point
+This is a growing list of scripts we've put together to make social scraping easier. 
 
-### Looking at data around lists, groups and pages 
-
-
-## Ethical Issues
-
-
-## Technology 
-
-### Scraping the web
-
-(To come soon)
+* Up to 3200 tweets from an individual account (includes tweet id, time stamp, location, text, retweet count, favorite count (though the favorite count is inaccurate for retweets), whether something was a manual retweet, how it was tweeted (tweetdek, android, etc.))
+* Twitter user bios (name, display name, bio, followers count (at time of scraping),  following count (at time of scraping), when the account was created, location given in the bio)
+* You can search Twitter via its search API going back 7 days and grab tweets (id, author name, timestamp when it was created, favorites (again, unreliable), retweets, text)
 
 ### Using APIs
 
+
 1. Start by getting developer oauth credentials from Twitter: [https://apps.twitter.com/] (https://apps.twitter.com/)
 If you don’t already have Python installed, start by getting [Python up and running](http://docs.python-guide.org/en/latest/starting/installation/).
-2. Also, if you don’t already have a favorite package manager, you should also make sure you have pip.
+2. Also, if you don’t already have a favorite package manager, [you should also make sure you have](https://pip.pypa.io/en/stable/installing/) `pip`.
 3. Install tweepy: `pip install tweepy`
-4. Copy tweet_dumper.py to wherever you keep your scripts. Edit it to include your developer oauth credentials at the top and the username you want to scrape at the bottom. (Thank you to Quartz Things reporter David Yanofsky for the original script.)
-5. Run it with run `python scrapername.py` to generate a csv of tweets.
+4. Copy the script you want to use to wherever you keep your scripts. Edit it to include your developer oauth credentials at the top and the username you want to scrape at the bottom. (Thank you to Quartz Things reporter David Yanofsky for the original script.)
+5. Run it with run `python scriptname.py` to generate a csv of tweets.
+
+
+
+## What stories you can tell
+
+More soon..!
