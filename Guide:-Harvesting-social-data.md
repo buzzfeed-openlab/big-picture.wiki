@@ -12,7 +12,7 @@ This is a growing list of scripts we've put together to make social scraping eas
 * [twitter_bio_info_compiler.py](https://github.com/buzzfeed-openlab/big-picture/blob/master/scripts/twitter_bio_info_compiler.py): Twitter user bios (name, display name, bio, followers count (at time of scraping),  following count (at time of scraping), when the account was created, location given in the bio)
 * [twitter_searcher.py](https://github.com/buzzfeed-openlab/big-picture/blob/master/scripts/twitter_searcher.py): You can search Twitter via its search API going back 7 days and grab tweets (id, author name, timestamp when it was created, favorites (again, unreliable), retweets, text)
 
-### Using APIs
+### Using Twitter's API
 
 #### Setup to tap into the Twitter API
 1. Start by getting developer oauth credentials from Twitter: [https://apps.twitter.com/] (https://apps.twitter.com/)
