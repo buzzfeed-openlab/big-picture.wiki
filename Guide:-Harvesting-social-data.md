@@ -19,10 +19,11 @@ This is a growing list of scripts we've put together to make social scraping eas
 If you don’t already have Python installed, start by getting [Python up and running](http://docs.python-guide.org/en/latest/starting/installation/).
 2. Also, if you don’t already have a favorite package manager, [you should also make sure you have](https://pip.pypa.io/en/stable/installing/) `pip`.
 3. Install tweepy: `pip install tweepy`
-4. Copy the script you want to use to wherever you keep your scripts and fill in your credentials.
+#### How to run each script
+1. Copy the script you want to use to wherever you keep your scripts and fill in your credentials.
 ![](https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/oauth-credentials.png)
-5. Follow the instructions in the comments to customize the script to your needs. 
-6. Run it with run `python scriptname.py` to generate a csv of tweets.
+2. Follow the instructions in the comments to customize the script to your needs. 
+3. Run it with run `python scriptname.py` to generate a csv of tweets.
 
 ## What stories you can tell
 
