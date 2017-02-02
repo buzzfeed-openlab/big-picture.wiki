@@ -9,8 +9,8 @@ Many stories lay dormant in the vast amounts of data produced by everyday consum
 This is a growing list of scripts we've put together to make social scraping easier. 
 
 * [tweet_dumper.py](https://github.com/buzzfeed-openlab/big-picture/blob/master/scripts/tweet_dumper.py): Up to 3200 tweets from an individual account (includes tweet id, time stamp, location, text, retweet count, favorite count (though the favorite count is inaccurate for retweets), whether something was a manual retweet, how it was tweeted (tweetdek, android, etc.)).
-* [twitter_info_scraper.py](https://github.com/buzzfeed-openlab/big-picture/blob/master/scripts/twitter_info_scraper.py): Twitter user bios (name, display name, bio, followers count (at time of scraping),  following count (at time of scraping), when the account was created, location given in the bio)
-* [twitter_search_api.py]():You can search Twitter via its search API going back 7 days and grab tweets (id, author name, timestamp when it was created, favorites (again, unreliable), retweets, text)
+* [twitter_bio_info_compiler.py](https://github.com/buzzfeed-openlab/big-picture/blob/master/scripts/twitter_bio_info_compiler.py): Twitter user bios (name, display name, bio, followers count (at time of scraping),  following count (at time of scraping), when the account was created, location given in the bio)
+* [twitter_searcher.py](https://github.com/buzzfeed-openlab/big-picture/blob/master/scripts/twitter_searcher.py):You can search Twitter via its search API going back 7 days and grab tweets (id, author name, timestamp when it was created, favorites (again, unreliable), retweets, text)
 
 ### Using APIs
 
@@ -21,8 +21,6 @@ If you don’t already have Python installed, start by getting [Python up and ru
 3. Install tweepy: `pip install tweepy`
 4. Copy the script you want to use to wherever you keep your scripts. Edit it to include your developer oauth credentials at the top and the username you want to scrape at the bottom. (Thank you to Quartz Things reporter David Yanofsky for the original script.)
 5. Run it with run `python scriptname.py` to generate a csv of tweets.
-
-
 
 ## What stories you can tell
 
