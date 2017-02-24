@@ -87,6 +87,36 @@ I asked around about good answers to both questions (secure collaborative editin
 
 > [Cryptomator](https://cryptomator.org/) is free and open source and very similar to Boxcryptor. It could use some usability/UX help for sure, but it seems to work OK.
 
+## Leaking Large Files (And Small Ones)
+
+Obviously, step on is [Secure Drop](https://securedrop.org/) -- information on using BuzzFeed's instance is at <https://tips.buzzfeed.com/>. You'll need [Tor Browser](https://www.torproject.org/projects/torbrowser.html), but it is a good idea to install Tor anyway and use it sometimes. If more people use Tor Browser, it is less interesting that any one person is using Tor browser. So use it to give cover to folks who need it, and you'll have it when you need it. 
+
+But here are a few other ways to share information _discretely_.
+
++ Firefox and Chrome both give you the option to browse without storing any history. In Firefox, you can open a `New Private Window`, in Chrome it's called `incognito`. If you're not worried about someone accessing your web traffic upstream from you, it's already on your computer. 
+
++ [Tutanota](https://tutanota.com/) allows you to create an email address and encrypt mail with it. 
+
+If you're already in touch over a secure messaging app like [Signal](https://whispersystems.org/blog/signal/) one option (again, depending on your threat model) is to use private browsing and create a pair of burner addresses on Tutanota and use that to share files. As long as you're always using "incongnito" or "private" mode, there won't be a record on your computer that you've been accessing <tutanota.com>. And by using a throwaway Tutanota address, you can avoid having a record of the correspondence stored in your Sent folder.
+
+## What About Meta Data
+
+As a general rule, if you're going to publish a sensitive file that was provided to you by a source, you should make sure you're stripping out any hidden data that might identify the source. 
+
+If you have a **PDF**, [PDFtk](https://www.pdflabs.com/docs/pdftk-cli-examples/) is your friend. You can see all the metadata attached to a particular PDF with `pdftk in.pdf dump_data output report.txt` -- and if there's data you'd like to cull, you can use `vim -b in.pdf` to open your PDF in vim, where you can actually find the Info strings, which are in key/value pairs. If you search by the key name (eg. Creator or Producer) you might find the values as strings, or as hashes. Replace the values with `00`s and you should be good. There's more good detail at [stack overflow](http://stackoverflow.com/questions/25544914/how-can-i-drop-metadata-fields-e-g-pagelabel-fields-from-pdfs). Depending on the document you might need to use `qpdf` too. 
+
+If you have **photos, video or audio files**, they often contain metadata that can be quite revealing. So start with [`exiftool`](https://en.wikipedia.org/wiki/ExifTool) -- that will show you most of the metadata attached to a file, which might include things like the model of the camera or recording device that was used to capture it, along with the date and time of capture and modification. 
+
+On Linux, if `exiftool` isn't already installed, you can install it with `sudo apt-get install exiftool`. If you're a Mac user, [start here](https://www.macupdate.com/app/mac/52791/exiftool) and let me know how it goes. 
+
+You can strip out a lot of metadata with `ffmpeg` -- this string:
+
+`ffmpeg -i in.mov -map_metadata -1 -c:v copy -c:a copy out.mov` 
+
+will do the trick. The `-map_metadata -1` flag will create an empty metadata source and overwrite your metadata with that. `-c:v copy` will copy the existing video codec from your file; `-c:a copy` will copy the existing audio codec. You might actually want a new codec, especially if you want to obscure all information about your audio or video source (eg. if you don't want anyone to be able to tell that this video was probably recorded on an Android phone)
+
+I've also been looking into `hachoir` which is a pretty intriguing tool. 
+
 
 
 # Threat Modeling for Journalists
