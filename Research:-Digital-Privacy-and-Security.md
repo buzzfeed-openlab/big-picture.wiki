@@ -88,6 +88,7 @@ I asked around about good answers to both questions (secure collaborative editin
 > [Cryptomator](https://cryptomator.org/) is free and open source and very similar to Boxcryptor. It could use some usability/UX help for sure, but it seems to work OK.
 
 ## Leaking Large Files (And Small Ones)
+_Edited Feb 27, 2017_
 
 Obviously, step on is [Secure Drop](https://securedrop.org/) -- information on using BuzzFeed's instance is at <https://tips.buzzfeed.com/>. You'll need [Tor Browser](https://www.torproject.org/projects/torbrowser.html), but it is a good idea to install Tor anyway and use it sometimes. If more people use Tor Browser, it is less interesting that any one person is using Tor browser. So use it to give cover to folks who need it, and you'll have it when you need it. 
 
@@ -102,6 +103,8 @@ If you're already in touch over a secure messaging app like [Signal](https://whi
 ## What About Meta Data
 
 As a general rule, if you're going to publish a sensitive file that was provided to you by a source, you should make sure you're stripping out any hidden data that might identify the source. 
+
+Once upon a time, [Tails](https://tails.boum.org/) included a "Metadata Anonymisation Toolkit" or [MAT](https://mat.boum.org/). Development is stalled but their page is a good explanation of points of concern. And Tactical Tech has a solid, but undated article on [Exposing the Invisible](https://exposingtheinvisible.org/guides/decoding-data/#metadataworkingwithmet). Before you use their suggested resources, double check that they're still actively maintained!
 
 If you have a **PDF**, [PDFtk](https://www.pdflabs.com/docs/pdftk-cli-examples/) is your friend. You can see all the metadata attached to a particular PDF with `pdftk in.pdf dump_data output report.txt` -- and if there's data you'd like to cull, you can use `vim -b in.pdf` to open your PDF in vim, where you can actually find the Info strings, which are in key/value pairs. If you search by the key name (eg. Creator or Producer) you might find the values as strings, or as hashes. Replace the values with `00`s and you should be good. There's more good detail at [stack overflow](http://stackoverflow.com/questions/25544914/how-can-i-drop-metadata-fields-e-g-pagelabel-fields-from-pdfs). Depending on the document you might need to use `qpdf` too. 
 
