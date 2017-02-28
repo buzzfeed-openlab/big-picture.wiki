@@ -102,7 +102,7 @@ If you're already in touch over a secure messaging app like [Signal](https://whi
 
 ## What About Meta Data
 
-As a general rule, if you're going to publish a sensitive file that was provided to you by a source, you should make sure you're stripping out any hidden data that might identify the source. 
+As a general rule, if you're going to publish a sensitive file that was provided to you by a source, you should make sure you're stripping out any hidden data that might identify the source, or [their location](https://www.vice.com/en_us/article/we-are-with-john-mcafee-right-now-suckers). 
 
 Once upon a time, [Tails](https://tails.boum.org/) included a "Metadata Anonymisation Toolkit" or [MAT](https://mat.boum.org/). Development is stalled but their page is a good explanation of points of concern. And Tactical Tech has a solid, but undated article on [Exposing the Invisible](https://exposingtheinvisible.org/guides/decoding-data/#metadataworkingwithmet). Before you use their suggested resources, double check that they're still actively maintained!
 
