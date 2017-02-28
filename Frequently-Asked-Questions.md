@@ -1,10 +1,8 @@
-(about [applying](http://www.buzzfeed.com/amandahickman/join-buzzfeed-open-lab) for an Open Lab fellowship)
+(Real questions that real people have asked about [applying](http://www.buzzfeed.com/amandahickman/join-buzzfeed-open-lab) for an Open Lab fellowship)
 
-> When will you decide?
+> When will you announce the next call?
 
-This was a much longer process than we would have liked, but we will be announcing our final fellows very soon. 
-
-We got a lot of really impressive applications this year and it was not easy to decide. Not easy at all. 
+We expect to release our next call for fellows in mid to late March 2017. [Subscribe to our newsletter](http://tinyletter.com/openlab) if you don't want to miss the call. 
 
 > Is it too late to apply?
 
