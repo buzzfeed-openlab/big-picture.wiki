@@ -98,29 +98,31 @@ But here are a few other ways to share information _discretely_.
 
 + [Tutanota](https://tutanota.com/) allows you to create an email address and encrypt mail with it. 
 
-If you're already in touch over a secure messaging app like [Signal](https://whispersystems.org/blog/signal/) one option (again, depending on your threat model) is to use private browsing and create a pair of burner addresses on Tutanota and use that to share files. As long as you're always using "incongnito" or "private" mode, there won't be a record on your computer that you've been accessing <tutanota.com>. And by using a throwaway Tutanota address, you can avoid having a record of the correspondence stored in your Sent folder.
+Together that means that if you're already in touch over a secure messaging app like [Signal](https://whispersystems.org/blog/signal/) one option (again, depending on your threat model) is to use private browsing and create a pair of burner addresses on Tutanota and use that to share files. As long as you're always using "incongnito" or "private" mode, there won't be a record on your computer that you've been accessing <tutanota.com>. And by using a throwaway Tutanota address, you can avoid having a record of the correspondence stored in your Sent folder.
 
 ## What About Meta Data
 
-As a general rule, if you're going to publish a sensitive file that was provided to you by a source, you should make sure you're stripping out any hidden data that might identify the source, or [their location](https://www.vice.com/en_us/article/we-are-with-john-mcafee-right-now-suckers). 
+As a general rule, if you're going to publish a sensitive file that was provided to you by a source, you should make sure you're stripping out any hidden data that might identify your source, or perhaps [their location](https://www.vice.com/en_us/article/we-are-with-john-mcafee-right-now-suckers). 
 
-Once upon a time, [Tails](https://tails.boum.org/) included a "Metadata Anonymisation Toolkit" or [MAT](https://mat.boum.org/). Development is stalled but their page is a good explanation of points of concern. And Tactical Tech has a solid, but undated article on [Exposing the Invisible](https://exposingtheinvisible.org/guides/decoding-data/#metadataworkingwithmet). Before you use their suggested resources, double check that they're still actively maintained!
+So how do you make sure you're not publishing any untoward metadata? That depends. 
 
 If you have a **PDF**, [PDFtk](https://www.pdflabs.com/docs/pdftk-cli-examples/) is your friend. You can see all the metadata attached to a particular PDF with `pdftk in.pdf dump_data output report.txt` -- and if there's data you'd like to cull, you can use `vim -b in.pdf` to open your PDF in vim, where you can actually find the Info strings, which are in key/value pairs. If you search by the key name (eg. Creator or Producer) you might find the values as strings, or as hashes. Replace the values with `00`s and you should be good. There's more good detail at [stack overflow](http://stackoverflow.com/questions/25544914/how-can-i-drop-metadata-fields-e-g-pagelabel-fields-from-pdfs). Depending on the document you might need to use `qpdf` too. 
 
+If you have a **Word Document** you probably want to just output it as a PDF to start with. Word documents often contain a ton of data about past edits. You also run the risk of re-distributing a virus. So just print it to PDF. 
+
+An **Excel Spreadsheet** is a big can of worms. The best approach to sanitizing a spreadsheet depends on why you want to publish it. So we can cross that bridge together once we get there. 
+
 If you have **photos, video or audio files**, they often contain metadata that can be quite revealing. So start with [`exiftool`](https://en.wikipedia.org/wiki/ExifTool) -- that will show you most of the metadata attached to a file, which might include things like the model of the camera or recording device that was used to capture it, along with the date and time of capture and modification. 
 
-On Linux, if `exiftool` isn't already installed, you can install it with `sudo apt-get install exiftool`. If you're a Mac user, [start here](https://www.macupdate.com/app/mac/52791/exiftool) and let me know how it goes. 
-
-You can strip out a lot of metadata with `ffmpeg` -- this string:
+On Linux, if `exiftool` isn't already installed, you can install it with `sudo apt-get install exiftool`. If you're a Mac user, [start here](https://www.macupdate.com/app/mac/52791/exiftool) and let me know how it goes. Once you know what metadata is attached to the file, you can strip out a lot of metadata with `ffmpeg`. This string --
 
 `ffmpeg -i in.mov -map_metadata -1 -c:v copy -c:a copy out.mov` 
 
-will do the trick. The `-map_metadata -1` flag will create an empty metadata source and overwrite your metadata with that. `-c:v copy` will copy the existing video codec from your file; `-c:a copy` will copy the existing audio codec. You might actually want a new codec, especially if you want to obscure all information about your audio or video source (eg. if you don't want anyone to be able to tell that this video was probably recorded on an Android phone)
+will do the trick -- `-map_metadata -1` flag creates an empty metadata source and overwrite your metadata with that. `-c:v copy` will copy the existing video codec from your file; `-c:a copy` will copy the existing audio codec. You might actually want a new codec, especially if you want to obscure all information about your audio or video source (eg. if you don't want anyone to be able to tell that this video was probably recorded on an Android phone)
 
-I've also been looking into `hachoir` which is a pretty intriguing tool. 
+I've also been looking into `hachoir` which is a pretty intriguing tool. Try `hachoir-metadata  in.mp4` and `hachoir-urwid in.mp4` will give you a good indicator of what you can see with either tool. So far, the tools described above are better fits for viewing and scrubbing metadata, but I may spend more time with Hachoir.
 
-
+Once upon a time, [Tails](https://tails.boum.org/) included a "Metadata Anonymisation Toolkit" or [MAT](https://mat.boum.org/). Development is stalled but their page is a good explanation of points of concern. And Tactical Tech has a solid, but undated article on [Exposing the Invisible](https://exposingtheinvisible.org/guides/decoding-data/#metadataworkingwithmet). Before you use their suggested resources, double check that they're still actively maintained!
 
 # Threat Modeling for Journalists
 
