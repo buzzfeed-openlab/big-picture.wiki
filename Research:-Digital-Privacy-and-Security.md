@@ -1,3 +1,5 @@
+I hold digital privacy office hours every Tuesday at 11 Pacific. These are my notes. 
+
 # Core principles:
 
 1) Software changes. Clarity about what you can protect and how you can protect it will serve you well even as the individual tools evolve. 
