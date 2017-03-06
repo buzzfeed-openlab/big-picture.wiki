@@ -1,12 +1,16 @@
-I hold digital privacy office hours every Tuesday at 11 Pacific. These are my notes. 
+I hold digital privacy office hours every Tuesday at 11 Pacific. My office hours are primarily for my colleagues at BuzzFeed, but I'm happy to take questions from outside the office. These are my notes. Keep in mind that they're very much geared towards journalists and their needs at work. Your needs may vary.
+
+-Amanda
 
 # Core principles:
 
-1) Software changes. Clarity about what you can protect and how you can protect it will serve you well even as the individual tools evolve. 
+My guiding principles are these: 
+
+1) Software changes, but knowing what you can protect and how you can protect it will serve you well even as the individual tools evolve. 
 
 2) There are a lot of good questions you can ask about [how to choose tools](https://ssd.eff.org/en/playlist/online-security-veteran#choosing-your-tools). Don't let all those questions stand in the way of getting started. 
 
-3) Threat modeling is smart and it is worth thinking about your specific circumstances, but you should also keep in mind that normalizing privacy and encryption goes a long way towards making it possible for other people to communicate securely. 
+3) Threat modeling is smart and it is worth thinking about your specific circumstances, but normalizing privacy and encryption goes a long way towards making it possible for other people to communicate securely. So consider making some choices in solidarity with people who really need that privacy.
 
 1. Using software builds community around software and community is core to success. The more people there are using a particular tool, the more usable it is. If you don't believe me, [I can explain](http://velociraptor.info/notes/wp-content/uploads/2010/09/foss.pdf).
 2. If the only people bothering with encryption are dissidents who have something to hide, then encryption itself is a sure sign that you're up to no good. You can protect other people's right to dissent by encrypting your own mundane conversations. 
