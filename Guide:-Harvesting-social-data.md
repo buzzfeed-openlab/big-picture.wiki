@@ -1,5 +1,3 @@
-# Mining data from social media platforms
-
 ![zoolander](https://cloud.githubusercontent.com/assets/3769472/23493747/11c76c1a-fedc-11e6-8b61-8da18bc72779.gif)
 
 
