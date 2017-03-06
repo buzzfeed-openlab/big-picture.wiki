@@ -106,7 +106,13 @@ But here are a few other ways to share information _discretely_.
 
 Together that means that if you're already in touch over a secure messaging app like [Signal](https://whispersystems.org/blog/signal/) one option (again, depending on your threat model) is to use private browsing and create a pair of burner addresses on Tutanota and use that to share files. As long as you're always using "incongnito" or "private" mode, there won't be a record on your computer that you've been accessing <tutanota.com>. And by using a throwaway Tutanota address, you can avoid having a record of the correspondence stored in your Sent folder.
 
-## What About Meta Data
+## Sanitize Unknown Files
+
+More on this TK, but don't download a random zip file and open it on your computer unless you want malware galore. Or spyware. One USB project:  <https://www.circl.lu/projects/CIRCLean/>
+
+More methods to make sure you can open files without compromising your computer TK, but only if you ask for them. 
+
+## Meta Data
 
 As a general rule, if you're going to publish a sensitive file that was provided to you by a source, you should make sure you're stripping out any hidden data that might identify your source, or perhaps [their location](https://www.vice.com/en_us/article/we-are-with-john-mcafee-right-now-suckers). 
 
