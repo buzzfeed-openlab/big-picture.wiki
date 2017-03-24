@@ -126,7 +126,9 @@ An **Excel Spreadsheet** is a big can of worms. The best approach to sanitizing 
 
 If you have **photos, video or audio files**, they often contain metadata that can be quite revealing. So start with [`exiftool`](https://en.wikipedia.org/wiki/ExifTool) -- that will show you most of the metadata attached to a file, which might include things like the model of the camera or recording device that was used to capture it, along with the date and time of capture and modification. 
 
-On Linux, if `exiftool` isn't already installed, you can install it with `sudo apt-get install exiftool`. If you're a Mac user, [start here](https://www.macupdate.com/app/mac/52791/exiftool) and let me know how it goes. Once you know what metadata is attached to the file, you can strip out a lot of metadata with `ffmpeg`. This string --
+On Linux, if `exiftool` isn't already installed, you can install it with `sudo apt-get install exiftool`. If you're a Mac user, [start here](https://www.macupdate.com/app/mac/52791/exiftool) and let me know how it goes. Once you know what metadata is attached to the file, you can strip out a lot of metadata with `ffmpeg` or `exiv2`. 
+
+I've had good luck with `exiv2 rm -da example.jpg` or This string --
 
 `ffmpeg -i in.mov -map_metadata -1 -c:v copy -c:a copy out.mov` 
 
