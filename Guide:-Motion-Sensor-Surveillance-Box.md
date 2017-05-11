@@ -28,7 +28,7 @@ VNC requires a client, host and viewer. The client is usually a web application 
 
 ## Prototype User Guide
 
-###Establishing VNC Connection Over WiFi (Viewer & Host Connection)
+### Establishing VNC Connection Over WiFi (Viewer & Host Connection)
 
 1. Download & install RealVNC Viewer (client) on the viewing machine.
 2. Identify camera pinhole in middle box. Place gift set under the tree with a good view and near an outlet.
@@ -41,7 +41,7 @@ VNC requires a client, host and viewer. The client is usually a web application 
 9. Bypass/accept security warning.
 10. Prototype connection credentials: there is no username, password: 'buzzfeed'
 
-###Launching the motion detection script
+### Launching the motion detection script
 
 1. With RPi accessories removed, use the viewing computer to establish VNC connection to the RPi desktop.
 2. Navigate to folders through a series of double-clicks - PATH:pi/santa_cam/raspxmas.py
@@ -50,29 +50,29 @@ VNC requires a client, host and viewer. The client is usually a web application 
 5. The script will initially detect a false positive and launch into record and preview mode for 1 minute. (Preview mode only happens when launching the script directly from the Raspberry Pi.)
 6. Next, the program will record for one minute following the actual detection of motion. Video files will save to that same folder. PATH:pi/santa_cam
 
-###Deleting Files
+### Deleting Files
 
 1. With VNC Viewer you are able to select any file on the host and use the drop menu to move them to the wastebasket. You can also empty the wastebasket afterwards.
 
-###Moving Files
+### Moving Files
 
 1. Use the VNC Viewer to select "Transfer Files" from the drop-menu (bottom, right drop menu).
 2. Select the files you'd like to send to your viewing machine and transfer.
 2. You may follow above directions to delete the video files after successfully transferring.
 
-###Viewing Files
+### Viewing Files
 
 1. Project files will output in a .h264 format. You may need a special media player to view them.
 2. If so, download & install VLC (http://www.videolan.org/vlc/download-macosx.html)
 3. Launch VLC and drag & drop the .h264 videos to watch.
 
-###Suggested Software for converting .h264 files 
+### Suggested Software for converting .h264 files 
 
 - Adobe Premiere (adobe.com)
 - MPEG Streamclip (squared5.com)
 - FFMpeg (ffmpegx.com) 
 
-###Troubleshooting
+### Troubleshooting
 A list of common issues (read: things that drove me crazy during this project) will be added in coming days.
 
 
