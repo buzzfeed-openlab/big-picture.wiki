@@ -54,9 +54,10 @@ Now you have a `secrets.py` file! 🤗 Open it up in a text editor of your choic
 * [twitter_bio_info_compiler.py](https://github.com/buzzfeed-openlab/big-picture/blob/master/scripts/scripts/twitter_bio_info_compiler.py): Twitter user bios (name, display name, bio, followers count (at time of scraping),  following count (at time of scraping), when the account was created, location given in the bio)
 * [twitter_searcher.py](https://github.com/buzzfeed-openlab/big-picture/blob/master/scripts/scripts/twitter_searcher.py): You can search Twitter via its search API going back 7 days and grab tweets (id, author name, timestamp when it was created, favorites (again, unreliable), retweets, text)
 
+<!--
 ### Using Facebook's API
 
-Facebook does not allow you to
+ Facebook does not allow you to -->
 
 #### Scripts
 * [fb_get_posts_fb_group.py](https://github.com/buzzfeed-openlab/big-picture/blob/master/scripts/scripts/fb_get_posts_fb_group.py) or [fb_get_posts_fb_group_multiple.py](https://github.com/buzzfeed-openlab/big-picture/blob/master/scripts/scripts/fb_get_posts_fb_group_multiple.py): These scripts allow you to gather data from _public_ Facebook groups, either from just one or multiple groups. Adapted from [@minimaxir](https://github.com/minimaxir/facebook-page-post-scraper)'s scripts.
