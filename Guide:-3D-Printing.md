@@ -1,5 +1,7 @@
 [[https://github.com/buzzfeed-openlab/big-picture/blob/master/assets/printers.jpg]]
 
+Definitely read [Ben Kreimer's review of our two printers](https://www.buzzfeed.com/benkreimer/3d-printer-review) to get a sense of how they differ.
+
 # LulzBot Mini
 
 ## Overview
@@ -116,6 +118,8 @@ Cons:
 - You have to manually level the bed and clean the extruder
 - Simplify 3d software can be... less than simple
 - More precision often means longer prints
+
+## Getting Started
 
 
 ## Tips and tricks
