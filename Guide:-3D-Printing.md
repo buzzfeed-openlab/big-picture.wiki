@@ -115,7 +115,7 @@ Pros:
 
 Cons:
 
-- You have to manually level the bed and clean the extruder
+- You have to [manually level the bed](https://www.simplify3d.com/support/articles/beginners-guide-to-auto-bed-leveling/) and clean the extruder
 - Simplify 3d software can be... less than simple
 - More precision often means longer prints
 
@@ -127,6 +127,7 @@ Cons:
 - There's an awesome troubleshooting guide here: [https://www.simplify3d.com/support/print-quality-troubleshoting](https://www.simplify3d.com/support/print-quality-troubleshooting/)
 - When printing long thin things, sometimes the first couple layers will stick fine but the print will come unstuck and become misaligned later on. This might be because the fan is cooling the thin parts of the print too quickly causing them to change shape. Try disabling fans altogether, or only turning them on well into the print.
 - For large substantial things, it might be tempting to leave the fans off. Unfortunately this can cause things to cool unevenly and warp in strange ways.
+- For printing with NinjaFlex, [this is a good overview of settings](https://talpadk.wordpress.com/2013/10/10/3d-printing-using-ninja-flex-filament/). 
 
 
 ## Known Problems
