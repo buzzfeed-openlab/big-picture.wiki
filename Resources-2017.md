@@ -16,5 +16,9 @@ https://wiki.digitalmethods.net/Dmi/ToolTrackerTracker
 - [TCAT](https://wiki.digitalmethods.net/Dmi/ToolDmiTcat) - tool to collect and analyze Twitter data:  https://wiki.digitalmethods.net/Dmi/ToolDmiTcat
 Issue Crawler and Hyphe - for hyperlink analysis to see relations between websites based on how they link amongst each other: https://wiki.digitalmethods.net/Dmi/ToolIssueCrawler , http://hyphe.medialab.sciences-po.fr/ 
 
+## Photo narratives:
 
+These are books, articles, and other readings that stood out to me as I worked and wrote.
 
+- Family Snaps: the Meaning of Domestic Photography, edited by Patricia Holland and Jo Spence. This provocative collection of essays digs into family photographic history through the framework of "memory work." They show the layers of memory, intensity of experience, and variety of perspective contained within.
+- 
