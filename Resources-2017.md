@@ -21,4 +21,4 @@ Issue Crawler and Hyphe - for hyperlink analysis to see relations between websit
 These are books, articles, and other readings that stood out to me as I worked and wrote.
 
 - Family Snaps: the Meaning of Domestic Photography, edited by Patricia Holland and Jo Spence. This provocative collection of essays digs into family photographic history through the framework of "memory work." They show the layers of memory, intensity of experience, and variety of perspective contained within.
-- 
+- [Narrating the Self, Elinor Ochs and Lisa Capps.](https://aec6905spring2013.files.wordpress.com/2013/01/ochos-narratingtheself.pdf) Annual Review of Anthropology (1996). Anthropologists Ochs and Capps lucidly compile examples from research and literature to show the ways that people make use of narrative to create and understand "self."
