@@ -1,4 +1,4 @@
-When we assembled our Year End Zine
+When we assembled our Year End Zine, these resources seemed especially relevant. 
 
 ## Social media data:
 
