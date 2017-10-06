@@ -29,13 +29,5 @@ These are books, articles, and other readings that stood out to me as I worked a
 
 
 
-## Machine Learning
-
-https://qz.com/1086797/theres-an-alt-right-version-of-everything/
-https://news.vice.com/story/technology-alone-cant-stop-online-harassment
-https://www.fastcodesign.com/90124399/why-ux-design-for-machine-learning-matters
-
-
-This is actually a syllabus of what to read and watch about AI and ethics wrapped up in a letter:
-https://www.fastcodesign.com/90137818/dear-elon-forget-killer-robots-heres-what-you-should-really-worry-about
-
+## Ethics and AI
+[Dear Elon–Forget Killer Robots. Here’s What You Should Really Worry About](https://www.fastcodesign.com/90137818/dear-elon-forget-killer-robots-heres-what-you-should-really-worry-about), FastCo August 25, 2017 – Caroline Sinders bundled some of her favorite suggestions on AI and ethics into a syllabus masquerading as letter to Elon Musk.
